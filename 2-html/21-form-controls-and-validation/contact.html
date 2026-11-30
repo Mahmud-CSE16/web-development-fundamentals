@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Contact - Harbor Books</title>
+  </head>
+  <body>
+    <h1>Contact us</h1>
+    <form action="/contact" method="post">
+      <p>
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option value="question">A question</option>
+          <option value="order">An order</option>
+          <option value="event">An event</option>
+        </select>
+      </p>
+      <p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3" cols="30"
+                  required minlength="10"></textarea>
+      </p>
+      <fieldset>
+        <legend>How should we reply?</legend>
+        <input type="radio" id="by-email" name="reply" value="email" checked>
+        <label for="by-email">By email</label>
+        <input type="radio" id="by-phone" name="reply" value="phone">
+        <label for="by-phone">By phone</label>
+      </fieldset>
+      <p>
+        <input type="checkbox" id="news" name="news" value="yes">
+        <label for="news">Send me the monthly newsletter</label>
+      </p>
+      <button type="submit">Send</button>
+    </form>
+  </body>
+</html>

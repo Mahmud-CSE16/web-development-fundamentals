@@ -1,0 +1,12 @@
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  background-color: lavender;
+  font-size: 24px;
+  width: 300px;
+  padding: 20px;
+  border: 5px solid darkslateblue;
+  margin: 20px auto;
+}

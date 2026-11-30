@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+header,
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  gap: var(--space);
+}
+
+a {
+  color: var(--accent);
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.role {
+  margin: 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space);
+}
+
+.card {
+  overflow: hidden;
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  margin: 0.5rem var(--space);
+}
+
+.card .tag {
+  display: inline-block;
+  margin: 0 var(--space) var(--space);
+  padding: 0.125rem 0.75rem;
+  font-size: 0.875rem;
+  color: var(--on-accent);
+  background-color: var(--accent);
+  border-radius: 999px;
+}
+
+.featured {
+  --accent: var(--warm);
+}

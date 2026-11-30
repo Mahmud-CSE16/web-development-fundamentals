@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1d1b2f;
+  background-color: #faf9fd;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+a {
+  color: #483d8b;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid #d98e00;
+  outline-offset: 2px;
+}
+
+nav {
+  background-color: #483d8b;
+}
+
+nav ul {
+  display: flex;
+  gap: 0.25rem;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  list-style-type: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 0.875rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+nav a:hover {
+  background-color: rgb(255 255 255 / 0.18);
+}
+
+nav a[aria-current="page"] {
+  color: #483d8b;
+  background-color: #ffffff;
+}
+
+.facts {
+  padding-left: 1.25rem;
+  list-style-type: square;
+}
+
+.facts li::marker {
+  color: #d98e00;
+}

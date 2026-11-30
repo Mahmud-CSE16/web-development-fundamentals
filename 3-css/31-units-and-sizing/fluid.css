@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: lavender;
+  font-size: 1.5rem;
+}
+
+.raw {
+  font-size: 6vw;
+}
+
+.safe {
+  font-size: clamp(2rem, 6vw, 3rem);
+}

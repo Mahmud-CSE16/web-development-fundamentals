@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>flex-grow</title>
+    <link rel="stylesheet" href="boxes.css">
+    <link rel="stylesheet" href="grow.css">
+  </head>
+  <body>
+    <p>no item grows</p>
+    <div class="row"><div>1</div><div>2</div><div>3</div></div>
+    <p>box 2 grows</p>
+    <div class="row"><div>1</div><div class="grow">2</div><div>3</div></div>
+    <p>all three grow</p>
+    <div class="row">
+      <div class="grow">1</div><div class="grow">2</div><div class="grow">3</div>
+    </div>
+    <p>box 2 takes a double share</p>
+    <div class="row">
+      <div class="grow">1</div><div class="grow2">2</div><div class="grow">3</div>
+    </div>
+  </body>
+</html>

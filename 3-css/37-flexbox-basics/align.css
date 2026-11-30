@@ -1,0 +1,6 @@
+.row { display: flex; gap: 12px; height: 80px; }
+p { margin: 8px 0 2px; font-family: monospace; }
+
+.start  { align-items: flex-start; }
+.center { align-items: center; }
+.end    { align-items: flex-end; }

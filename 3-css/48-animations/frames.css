@@ -1,0 +1,4 @@
+.notice, .spinner { animation: none; }
+.strip { display: flex; gap: 20px; margin-bottom: 20px; }
+.slot { width: 120px; padding: 8px; border: 2px dashed #9a94c9; border-radius: 8px; }
+.spinner { display: block; margin: 10px 0; }

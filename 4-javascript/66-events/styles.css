@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 16px; }
+button, input { font: inherit; padding: 4px 8px; }
+.book { padding: 4px 8px; cursor: pointer; }
+.featured { background: darkslateblue; color: white; }
+.hidden { display: none; }

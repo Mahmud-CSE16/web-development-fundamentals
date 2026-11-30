@@ -1,0 +1,19 @@
+.pair {
+  background-color: gold;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.box {
+  background-color: lavender;
+  font-size: 22px;
+  padding: 8px;
+}
+
+.bottom-40 {
+  margin-bottom: 40px;
+}
+
+.top-20 {
+  margin-top: 20px;
+}

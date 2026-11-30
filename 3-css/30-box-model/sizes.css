@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+.ruler {
+  width: 300px;
+  background-color: gold;
+  font-size: 24px;
+}
+
+.card {
+  width: 300px;
+  padding: 20px;
+  border: 5px solid darkslateblue;
+  background-color: lavender;
+  font-size: 24px;
+}

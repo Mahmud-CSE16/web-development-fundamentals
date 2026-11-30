@@ -1,0 +1,10 @@
+@media (min-width: 720px) {
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  main { max-width: 960px; margin: 0 auto; }
+  .books { grid-template-columns: repeat(3, 1fr); }
+  .book { flex-direction: column; text-align: center; }
+}

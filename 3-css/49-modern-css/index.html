@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Modern CSS</title>
+    <link rel="stylesheet" href="nesting.css">
+    <link rel="stylesheet" href="layers.css">
+    <link rel="stylesheet" href="logical.css">
+    <link rel="stylesheet" href="supports.css">
+  </head>
+  <body>
+    <section id="nesting">
+      <article class="book"><h3>Dune</h3><p class="price">$12.99</p></article>
+      <article class="book featured"><h3>Frankenstein</h3><p class="price">$8.75</p></article>
+    </section>
+    <nav id="menu">
+      <a href="catalog.html">Catalog</a>
+      <a href="contact.html" class="button">Contact us</a>
+    </nav>
+    <section id="logical">
+      <p class="physical">Welcome to the bookshop</p>
+      <p class="physical" dir="rtl" lang="ar">مرحبا بكم في متجر الكتب</p>
+      <p class="logical">Welcome to the bookshop</p>
+      <p class="logical" dir="rtl" lang="ar">مرحبا بكم في متجر الكتب</p>
+    </section>
+    <ul id="supports">
+      <li class="grid">Grid layout: </li>
+      <li class="has">The has selector: </li>
+      <li class="anchor">Anchor positioning: </li>
+      <li class="teleport">A made-up value: </li>
+    </ul>
+  </body>
+</html>

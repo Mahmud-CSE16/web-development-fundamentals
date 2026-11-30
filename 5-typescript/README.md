@@ -1,0 +1,16 @@
+# 5. TypeScript
+
+83. [Why TypeScript](83-why-typescript/)
+84. [Basic types and inference](84-basic-types-and-inference/)
+85. [Typing functions](85-typing-functions/)
+86. [Object types and interfaces](86-object-types-and-interfaces/)
+87. [Unions and narrowing](87-unions-and-narrowing/)
+88. [Classes in TypeScript](88-classes-in-typescript/)
+89. [Generics](89-generics/)
+90. [Utility types](90-utility-types/)
+91. [any, unknown, never, and strict mode](91-any-unknown-never-and-strict/)
+92. [Typing the DOM](92-typing-the-dom/)
+93. [Portfolio project: converting to TypeScript](93-portfolio-in-typescript/)
+94. [Typing API data](94-typing-api-data/)
+95. [tsconfig and modules](95-tsconfig-and-modules/)
+96. [Project: converting to TypeScript](96-project-convert-to-typescript/)

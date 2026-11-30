@@ -1,0 +1,41 @@
+body {
+  max-width: 40rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+#books {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.book {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border: 1px solid #c9c6d9;
+  border-radius: 0.5rem;
+}
+
+.book img {
+  width: 3.25rem;
+  height: auto;
+}
+
+.book h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.book p {
+  margin: 0.15rem 0 0;
+}
+
+.price {
+  font-weight: 600;
+  color: #483d8b;
+}

@@ -1,0 +1,8 @@
+a[href^="https"] {
+  color: crimson;
+}
+
+a[href$=".pdf"] {
+  font-weight: bold;
+  background-color: lemonchiffon;
+}

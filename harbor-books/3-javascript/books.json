@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dune",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "price": 12.99,
+    "genre": "Science fiction",
+    "rating": 4.8,
+    "cover": "images/dune.jpg",
+    "blurb": "A young heir, a desert planet, and the spice everyone wants. The science fiction epic that started it all."
+  },
+  {
+    "id": "war-and-peace",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "price": 14.50,
+    "genre": "Classic",
+    "rating": 4.5,
+    "cover": "images/war-and-peace.jpg",
+    "blurb": "Five families, Napoleon's march on Moscow, and the question of how to live a good life."
+  },
+  {
+    "id": "pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 9.99,
+    "genre": "Classic",
+    "rating": 4.7,
+    "cover": "images/pride-and-prejudice.jpg",
+    "blurb": "Elizabeth Bennet meets the proud Mr. Darcy, and both learn that first impressions can be wrong."
+  },
+  {
+    "id": "moby-dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "price": 11.25,
+    "genre": "Adventure",
+    "rating": 4.1,
+    "cover": "images/moby-dick.jpg",
+    "blurb": "Captain Ahab chases the white whale across every ocean, and takes his whole crew with him."
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "price": 8.75,
+    "genre": "Horror",
+    "rating": 4.4,
+    "cover": "images/frankenstein.jpg",
+    "blurb": "A young scientist builds a living creature, then runs from what he has made."
+  },
+  {
+    "id": "the-odyssey",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "price": 10.00,
+    "genre": "Poetry",
+    "rating": 4.3,
+    "cover": "images/the-odyssey.jpg",
+    "blurb": "Ten years after the Trojan War, Odysseus is still trying to sail home to his family."
+  }
+]

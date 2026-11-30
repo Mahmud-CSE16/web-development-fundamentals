@@ -1,0 +1,16 @@
+@layer base, components;
+
+@layer base {
+  #menu { display: flex; gap: 20px; align-items: center; margin-block: 20px; }
+  #menu a { color: darkslateblue; }
+}
+
+@layer components {
+  .button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: darkslateblue;
+    color: white;
+    text-decoration: none;
+  }
+}

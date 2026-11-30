@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Harbor Books</title>
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="forms.css">
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Contact us</h1>
+      <p>Come by the shop, or <a href="#form">send us a message</a>.</p>
+      <ul class="facts">
+        <li>Open every day, 9 to 6</li>
+        <li>12 Quay Street</li>
+        <li>hello@harborbooks.example</li>
+      </ul>
+      <form id="form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option>An order</option>
+          <option>A book request</option>
+          <option>Something else</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light dark;
+  --ink: light-dark(#1d1b2f, #eceaf7);
+  --paper: light-dark(#faf9fd, #14131f);
+  --surface: light-dark(#ffffff, #1f1d2e);
+  --line: light-dark(#d9d6e8, #3a3750);
+  --accent: light-dark(#5b4bc4, #a99bff);
+  --on-accent: light-dark(#ffffff, #14131f);
+  --warm: light-dark(#c2410c, #fb923c);
+  --space: 1rem;
+  --radius: 0.75rem;
+}

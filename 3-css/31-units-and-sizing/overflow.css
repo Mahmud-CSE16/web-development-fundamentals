@@ -1,0 +1,17 @@
+.note {
+  width: 260px;
+  height: 70px;
+  padding: 6px;
+  border: 3px solid darkslateblue;
+  background-color: lavender;
+  font-size: 22px;
+  margin-bottom: 90px;
+}
+
+.cut {
+  overflow: hidden;
+}
+
+.scroll {
+  overflow: auto;
+}

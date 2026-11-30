@@ -1,0 +1,20 @@
+const KEY = "readingList";
+
+function isIdList(value) {
+  return Array.isArray(value) && value.every((item) => typeof item === "string");
+}
+
+export function loadList() {
+  const saved = localStorage.getItem(KEY);
+  if (saved === null) {
+    return [];
+  }
+  const data = JSON.parse(saved);
+  return isIdList(data) ? data : [];
+}
+
+export function toggleBook(list, id) {
+  const next = list.includes(id) ? list.filter((item) => item !== id) : [...list, id];
+  localStorage.setItem(KEY, JSON.stringify(next));
+  return next;
+}

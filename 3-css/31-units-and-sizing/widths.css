@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.frame {
+  width: 80%;
+  margin: 0 auto;
+  border: 3px dashed gray;
+}
+
+.bar {
+  background-color: lavender;
+  border: 3px solid darkslateblue;
+  font-size: 32px;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.fixed {
+  width: 300px;
+}
+
+.half {
+  width: 50%;
+}
+
+.window {
+  width: 50vw;
+}

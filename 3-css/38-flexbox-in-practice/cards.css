@@ -1,0 +1,15 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #faf9fd; }
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+.card {
+  flex: 1 1 220px;
+  padding: 16px;
+  background: white;
+  border: 1px solid #d9d4f0;
+  border-radius: 8px;
+}
+.card h2 { margin: 0; font-size: 1.2rem; color: #5b4bc4; }

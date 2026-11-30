@@ -1,0 +1,9 @@
+.row { display: flex; }
+p { margin: 8px 0 2px; font-family: monospace; }
+
+.start   { justify-content: flex-start; }
+.center  { justify-content: center; }
+.end     { justify-content: flex-end; }
+.between { justify-content: space-between; }
+.around  { justify-content: space-around; }
+.evenly  { justify-content: space-evenly; }

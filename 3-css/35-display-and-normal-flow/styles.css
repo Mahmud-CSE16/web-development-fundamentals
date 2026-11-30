@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 1.25rem;
+}
+
+h1, nav, p {
+  background-color: #dcd9f2;
+}
+
+a, strong {
+  background-color: #ffd866;
+}
+
+nav a {
+  display: inline-block;
+  width: 150px;
+  padding: 14px 16px;
+  background-color: #483d8b;
+  color: white;
+  text-align: center;
+}
+
+.notice {
+  display: none;
+}

@@ -1,0 +1,30 @@
+/* 1. Tokens */
+:root {
+  --brand: darkslateblue;
+  --ink: #1d1b2f;
+  --muted: #555;
+  --line: #d8d5ee;
+  --tint: #efedfa;
+}
+
+/* 2. Base */
+body { font-family: system-ui, sans-serif; margin: 24px; color: var(--ink); }
+
+/* 3. Layout */
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+/* 4. Components */
+.book { padding: 16px; border: 2px solid var(--line); border-radius: 10px; }
+.book__title { margin: 0; font-size: 1.2rem; color: var(--brand); }
+.book__author { margin: 4px 0; color: var(--muted); }
+.book__price { margin: 4px 0; color: var(--brand); font-weight: 600; }
+.book--featured { background: var(--tint); border-color: var(--brand); }
+
+/* 5. Utilities */
+.text-center { text-align: center; }

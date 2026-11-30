@@ -1,0 +1,16 @@
+div {
+  margin-bottom: 40px;
+}
+
+p {
+  margin: 0;
+  padding: 12px 20px;
+  height: 26px;
+  color: black;
+  font-size: 22px;
+}
+
+.hsl-yellow { background-color: hsl(60 100% 50%); }
+.hsl-blue { background-color: hsl(240 100% 50%); }
+.ok-yellow { background-color: oklch(0.75 0.12 100); }
+.ok-blue { background-color: oklch(0.75 0.12 265); }

@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; margin: 16px; }
+#cover { float: right; }
+ul { margin-right: 100px; }
+.book { padding: 4px 8px; }
+.featured { background: darkslateblue; color: white; }
+.hidden { display: none; }

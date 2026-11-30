@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Harbor Books</title>
+  </head>
+  <body>
+    <h1>Harbor Books</h1>
+    <p id="note"></p>
+    <script>
+      document.cookie = "visitor=alex";
+      document.cookie = "theme=dark";
+      document.querySelector("#note").textContent =
+        "Cookies this page can read: " + document.cookie;
+    </script>
+  </body>
+</html>

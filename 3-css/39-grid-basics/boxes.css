@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; margin: 16px; }
+.grid {
+  background: #ece9fb;
+  border: 2px dashed #5b4bc4;
+  padding: 8px;
+}
+.grid div {
+  background: #5b4bc4;
+  color: white;
+  font-weight: bold;
+  padding: 10px 18px;
+  border: 2px solid white;
+}

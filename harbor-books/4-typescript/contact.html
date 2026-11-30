@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Harbor Books</title>
+    <meta name="description" content="Send Harbor Books a message about a book, an order, or the book club, or visit us at 12 Quay Street, open every day, 9 to 6.">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="images/harbor-logo.svg" alt="" width="36" height="36">
+        Harbor Books
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="index.html#book-club">Book club</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="page-intro">
+        <p class="eyebrow">Visit and contact</p>
+        <h1>Come and see us</h1>
+        <p class="lead">Ask about a book, reserve a copy, or save a seat at the book club. We answer every message within a day.</p>
+      </div>
+      <div class="contact-layout">
+        <form class="card contact-form" action="contact.html" method="get">
+          <h2>Send us a message</h2>
+          <p class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </p>
+          <p class="field">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+          <p class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Choose one</option>
+              <option value="book">A question about a book</option>
+              <option value="reserve">Reserve a copy</option>
+              <option value="club">The book club</option>
+              <option value="other">Something else</option>
+            </select>
+          </p>
+          <p class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+          </p>
+          <p><button class="button" type="submit">Send message</button></p>
+        </form>
+        <aside class="card visit-card">
+          <img src="images/reading-corner.jpg" alt="The reading corner: a worn leather armchair with a tartan blanket, a cup of tea on a side table, and the harbor through the window" width="320" height="180" loading="lazy">
+          <h2>Find the shop</h2>
+          <address>
+            12 Quay Street, by the ferry steps<br>
+            <a href="mailto:hello@harborbooks.example">hello@harborbooks.example</a>
+          </address>
+          <h3>Opening hours</h3>
+          <p>Open every day, 9 am to 6 pm.</p>
+          <h3>Book club</h3>
+          <p>First Thursday of every month, 7 pm.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="footer-name">Harbor Books</p>
+      <p>Independent bookshop by the water. 12 Quay Street, open every day, 9 to 6.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="catalog.html">Catalog</a>
+        <a href="index.html#book-club">Book club</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:hello@harborbooks.example">hello@harborbooks.example</a>
+      </nav>
+      <p class="fine-print">&copy; 2026 Harbor Books. Prices in US dollars.</p>
+    </footer>
+  </body>
+</html>

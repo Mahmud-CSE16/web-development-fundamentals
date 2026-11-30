@@ -1,0 +1,126 @@
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  color: #ecebf5;
+  background-color: #14121f;
+}
+
+.dark .site-header {
+  background-color: #14121f;
+  border-color: #2a2740;
+}
+
+.dark .brand,
+.dark .learning strong {
+  color: #ecebf5;
+}
+
+.dark .site-header nav a,
+.dark .intro,
+.dark .about p,
+.dark .section-intro,
+.dark .card p,
+.dark .social a {
+  color: #b5b2c9;
+}
+
+.dark .site-header nav a:hover {
+  color: #ffffff;
+  background-color: #24213a;
+}
+
+.dark a,
+.dark .tag,
+.dark .eyebrow {
+  color: #b9adff;
+}
+
+.dark .tag,
+.dark .eyebrow {
+  background-color: #262046;
+}
+
+.dark .button.primary {
+  color: #ffffff;
+  background-color: #6a5ae0;
+  box-shadow: 0 8px 24px rgb(106 90 224 / 0.35);
+}
+
+.dark .button.secondary,
+.dark #theme-toggle,
+.dark .filters button {
+  color: #ecebf5;
+  background-color: #1c1a2b;
+  border-color: #353150;
+}
+
+.dark .filters button.active {
+  background-color: #6a5ae0;
+  border-color: #6a5ae0;
+}
+
+.dark .portrait {
+  border-color: #1c1a2b;
+  box-shadow: 16px 16px 0 #2a2350, 0 30px 60px rgb(0 0 0 / 0.4);
+}
+
+.dark .card,
+.dark .skills-card {
+  background-color: #1c1a2b;
+  border-color: #2e2a44;
+  box-shadow: none;
+}
+
+.dark .card:hover {
+  border-color: #6a5ae0;
+}
+
+.dark .skills li {
+  background-color: #24213a;
+  border-color: #353150;
+}
+
+.dark .skills-card .learning {
+  border-color: #2e2a44;
+}
+
+.dark .testimonial {
+  background-color: #3d3196;
+}
+
+.dark .contact {
+  background-color: #1c1a2b;
+  border: 1px solid #2e2a44;
+}
+
+.dark #contact-form {
+  color: #ecebf5;
+  background-color: #24213a;
+}
+
+.dark #contact-form input,
+.dark #contact-form textarea {
+  color: #ecebf5;
+  background-color: #14121f;
+  border-color: #3a3654;
+}
+
+.dark #contact-form .invalid {
+  border-color: #fb8a5c;
+  background-color: #2a1a1a;
+}
+
+.dark #contact-form .error {
+  color: #fdab86;
+}
+
+.dark #form-status {
+  color: #6ee7a0;
+}
+
+.dark .site-footer {
+  color: #8f8ba6;
+  border-color: #2a2740;
+}

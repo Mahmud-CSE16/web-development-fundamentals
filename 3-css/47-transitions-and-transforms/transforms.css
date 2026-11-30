@@ -1,0 +1,15 @@
+body { font-family: system-ui, sans-serif; margin: 28px; }
+.row { display: flex; gap: 48px; }
+.slot { border: 2px dashed #9a94c9; border-radius: 8px; }
+.box {
+  width: 100px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: darkslateblue;
+  color: white;
+}
+.move { transform: translate(24px, -12px); }
+.grow { transform: scale(1.25); }
+.turn { transform: rotate(15deg); }

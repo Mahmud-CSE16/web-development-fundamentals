@@ -1,0 +1,26 @@
+@media (min-width: 720px) {
+  section {
+    padding: 4.5rem 0;
+  }
+
+  .hero {
+    grid-template-columns: 7fr 5fr;
+    gap: 4rem;
+    padding: 5rem 0 6rem;
+  }
+
+  .about {
+    grid-template-columns: 3fr 2fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .projects {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonial,
+  .contact {
+    padding: 4rem;
+  }
+}

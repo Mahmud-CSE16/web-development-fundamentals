@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  color: #1d1b2f;
+  background-color: #f1f0f7;
+}
+
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.book {
+  padding: 1rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+}
+
+.book img {
+  display: block;
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.book h3,
+.book p {
+  margin: 0.5rem 0 0;
+}
+
+.price {
+  font-weight: 700;
+  color: #483d8b;
+}
+
+@media (min-width: 700px) {
+  .page {
+    grid-template-columns: 1fr 14rem;
+  }
+}
+
+main,
+aside {
+  container-type: inline-size;
+}
+
+@container (min-width: 400px) {
+  .book {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .book img {
+    width: 8rem;
+  }
+}
+
+.book h3 {
+  font-size: clamp(1.125rem, 6cqi, 2rem);
+}

@@ -1,0 +1,60 @@
+form {
+  display: grid;
+  gap: 0.375rem;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #d9d6e8;
+  border-radius: 0.75rem;
+}
+
+label {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid #8b87a3;
+  border-radius: 0.5rem;
+}
+
+::placeholder {
+  color: #77738c;
+}
+
+input:user-invalid {
+  background-color: #fdf1f0;
+  border-color: #b3261e;
+}
+
+button {
+  justify-self: start;
+  margin-top: 0.75rem;
+  padding: 0.625rem 1.25rem;
+  color: #ffffff;
+  background-color: #483d8b;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2c2460;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

@@ -1,0 +1,10 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 24px;
+}
+h1 {
+  color: darkslateblue;
+}
+.note {
+  display: none;
+}

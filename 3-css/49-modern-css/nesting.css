@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 24px; }
+#nesting { display: flex; gap: 16px; margin-bottom: 24px; }
+.book {
+  padding: 16px;
+  border: 2px solid #d8d5ee;
+  border-radius: 10px;
+  h3 { margin: 0; color: darkslateblue; }
+  .price { margin: 4px 0 0; font-weight: 600; }
+  &.featured { background: #efedfa; border-color: darkslateblue; }
+}

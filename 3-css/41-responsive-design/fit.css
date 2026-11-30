@@ -1,0 +1,12 @@
+body { font-family: monospace; margin: 16px; }
+.row { display: flex; gap: 20px; }
+p { margin: 0 0 4px; }
+img {
+  width: 180px;
+  height: 180px;
+  background: #ece9fb;
+  border: 2px dashed #5b4bc4;
+}
+.fill    { object-fit: fill; }
+.contain { object-fit: contain; }
+.cover   { object-fit: cover; }

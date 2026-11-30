@@ -1,0 +1,21 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.book {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+}

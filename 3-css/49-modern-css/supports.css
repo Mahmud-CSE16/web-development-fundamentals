@@ -1,0 +1,14 @@
+#supports li::after { content: "no"; color: #b3261e; font-weight: 600; }
+
+@supports (display: grid) {
+  #supports .grid::after { content: "yes"; color: #1a7f37; }
+}
+@supports selector(:has(a)) {
+  #supports .has::after { content: "yes"; color: #1a7f37; }
+}
+@supports (anchor-name: --shelf) {
+  #supports .anchor::after { content: "yes"; color: #1a7f37; }
+}
+@supports (display: teleport) {
+  #supports .teleport::after { content: "yes"; color: #1a7f37; }
+}

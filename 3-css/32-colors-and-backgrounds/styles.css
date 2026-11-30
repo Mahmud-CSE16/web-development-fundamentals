@@ -1,0 +1,14 @@
+.banner {
+  background-color: #483d8b;
+  background-image:
+    linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),
+    url("images/shop-front.jpg");
+  background-size: cover;
+  background-position: bottom;
+  color: white;
+  padding: 24px;
+}
+
+.note {
+  color: dimgray;
+}

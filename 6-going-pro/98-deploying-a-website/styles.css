@@ -1,0 +1,68 @@
+body {
+  margin: 0 auto;
+  padding: 1rem;
+  max-width: 60rem;
+  font-family: system-ui, sans-serif;
+  color: #1d1b2f;
+  background-color: #faf9fd;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+a {
+  color: #5b4bc4;
+}
+
+nav a {
+  margin-left: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+}
+
+#home {
+  text-align: center;
+}
+
+.portrait {
+  width: 8rem;
+  height: auto;
+  border-radius: 50%;
+}
+
+.role {
+  color: #5b4bc4;
+}
+
+.projects {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 10px rgb(29 27 47 / 0.12);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.card h2 {
+  margin: 0.75rem 1rem;
+  font-size: 1.125rem;
+}
+
+@media (min-width: 720px) {
+  .projects {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,20 @@
+body { font-family: system-ui, sans-serif; margin: 32px; background: #f4f3fa; }
+.book {
+  display: grid;
+  gap: 4px;
+  width: 150px;
+  padding: 16px;
+  border-radius: 10px;
+  background: white;
+  color: #1d1b2f;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.book:hover,
+.book:focus-visible {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 14px 24px rgb(0 0 0 / 0.25);
+}
+.title { font-weight: 600; }
+.price { color: darkslateblue; }

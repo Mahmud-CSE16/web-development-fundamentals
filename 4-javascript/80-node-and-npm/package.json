@@ -1,0 +1,11 @@
+{
+  "name": "harbor-tools",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "report": "node report.js"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}

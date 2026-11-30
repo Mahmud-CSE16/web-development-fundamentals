@@ -1,0 +1,17 @@
+# 2. HTML
+
+12. [Your first HTML page](12-first-html-page/)
+13. [Text: headings, paragraphs, and lists](13-text-headings-and-lists/)
+14. [Links and file paths](14-links-and-paths/)
+15. [Images](15-images/)
+16. [Audio, video, and iframes](16-audio-video-and-iframes/)
+17. [Semantic HTML and page structure](17-semantic-html-and-structure/)
+18. [Portfolio project: your own page](18-portfolio-html-page/)
+19. [Tables](19-tables/)
+20. [Forms: the basics](20-forms-basics/)
+21. [Form controls and validation](21-form-controls-and-validation/)
+22. [The head and meta tags](22-the-head-and-meta-tags/)
+23. [Accessibility basics](23-accessibility-basics/)
+24. [HTML for search engines](24-html-for-seo/)
+25. [Dialog, details, and popover](25-dialog-details-and-popover/)
+26. [Project: a multi-page website](26-project-html-site/)

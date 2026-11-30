@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catalog | Harbor Books</title>
+    <meta name="description" content="All six books in stock at Harbor Books. Search by title or author, filter by genre, and keep a reading list.">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="catalog.css">
+    <script type="module" src="catalog.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="images/harbor-logo.svg" alt="" width="36" height="36">
+        Harbor Books
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="catalog.html" aria-current="page">Catalog</a>
+        <a href="index.html#book-club">Book club</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="page-intro">
+        <p class="eyebrow">The shelves</p>
+        <h1>Catalog</h1>
+        <p class="lead">Find a book by its title or its author, and keep a list of the ones you mean to read.</p>
+      </div>
+      <div class="section catalog-layout">
+        <div>
+          <form class="card toolbar" role="search">
+            <p class="field">
+              <label for="search">Search</label>
+              <input type="search" id="search" placeholder="Title or author">
+            </p>
+            <p class="field">
+              <label for="genre">Genre</label>
+              <select id="genre">
+                <option value="">All genres</option>
+              </select>
+            </p>
+          </form>
+          <p class="status" id="status" aria-live="polite">Loading the catalog...</p>
+          <section class="book-grid" id="catalog" aria-label="Books"></section>
+        </div>
+        <aside class="card reading-list">
+          <h2>Your reading list</h2>
+          <ul id="reading-list"></ul>
+          <p class="list-total" id="list-total">Nothing saved yet. Add a book and it waits here, even after you close the page.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="footer-name">Harbor Books</p>
+      <p>Independent bookshop by the water. 12 Quay Street, open every day, 9 to 6.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="catalog.html">Catalog</a>
+        <a href="index.html#book-club">Book club</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:hello@harborbooks.example">hello@harborbooks.example</a>
+      </nav>
+      <p class="fine-print">&copy; 2026 Harbor Books. Prices in US dollars.</p>
+    </footer>
+  </body>
+</html>

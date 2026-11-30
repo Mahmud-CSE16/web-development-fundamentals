@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Dune - Harbor Books</title>
+  </head>
+  <body>
+    <h1>Dune</h1>
+    <p>By Frank Herbert. In stock at the shop.</p>
+    <button commandfor="reserve" command="show-modal">Reserve this book</button>
+    <dialog id="reserve">
+      <h2>Reserve Dune?</h2>
+      <p>We will keep a copy at the counter for three days.</p>
+      <form method="dialog">
+        <button value="cancel">Cancel</button>
+        <button value="reserve">Reserve</button>
+      </form>
+    </dialog>
+  </body>
+</html>

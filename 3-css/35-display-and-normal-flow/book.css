@@ -1,0 +1,9 @@
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 1.25rem;
+}
+
+.cover {
+  float: left;
+  margin-right: 20px;
+}
