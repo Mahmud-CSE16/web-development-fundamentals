@@ -1,8 +1,13 @@
 # Fetch and JSON
 
-Lesson 76 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/76-fetch-and-json) · Video coming soon
+Lesson 76 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/76-fetch-and-json)
+
+[![Watch the video: Fetch and JSON](figures/video.jpg)](https://www.youtube.com/watch?v=mbS4lqzrd4s)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=mbS4lqzrd4s)** · 15 min · available from 20 February 2027, 00:00 UTC
 
 > In this lesson you'll learn what an API is, request data from one with fetch, read JSON, and handle a failed request.
+
 ## What you'll learn
 
 - Explain what an API is and how it differs from a web page

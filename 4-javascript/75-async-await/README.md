@@ -1,8 +1,13 @@
 # Async and await
 
-Lesson 75 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/75-async-await) · Video coming soon
+Lesson 75 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/75-async-await)
+
+[![Watch the video: Async and await](figures/video.jpg)](https://www.youtube.com/watch?v=RAenQtEpFco)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=RAenQtEpFco)** · 13 min · available from 19 February 2027, 12:00 UTC
 
 > In this lesson you'll write waiting code that reads top to bottom, and handle its errors.
+
 ## What you'll learn
 
 - Wait for a promise with `await` and store its value in a variable

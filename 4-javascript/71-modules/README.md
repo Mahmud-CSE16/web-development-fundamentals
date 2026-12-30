@@ -1,8 +1,13 @@
 # Modules
 
-Lesson 71 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/71-modules) · Video coming soon
+Lesson 71 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/71-modules)
+
+[![Watch the video: Modules](figures/video.jpg)](https://www.youtube.com/watch?v=6FMlt9RPT2s)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=6FMlt9RPT2s)** · 14 min · available from 17 February 2027, 12:00 UTC
 
 > In this lesson you'll split code across files with import and export so a growing project stays readable.
+
 ## What you'll learn
 
 - Explain what a module is and what problem it solves

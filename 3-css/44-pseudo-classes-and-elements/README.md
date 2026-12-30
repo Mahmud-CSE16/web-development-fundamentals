@@ -1,8 +1,13 @@
 # Pseudo-classes and pseudo-elements
 
-Lesson 44 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/44-pseudo-classes-and-elements) · Video coming soon
+Lesson 44 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/44-pseudo-classes-and-elements)
+
+[![Watch the video: Pseudo-classes and pseudo-elements](figures/video.jpg)](https://www.youtube.com/watch?v=k2zvXIThLZ8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=k2zvXIThLZ8)** · 14 min · available from 31 January 2027, 12:00 UTC
 
 > In this lesson you'll style states like hover and focus, pick elements by position, select a parent with has, and add decoration with before and after.
+
 ## What you'll learn
 
 - Style an element only while it is in a state, such as hovered, focused, or checked

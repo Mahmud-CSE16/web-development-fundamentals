@@ -1,8 +1,13 @@
 # Form controls and validation
 
-Lesson 21 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/21-form-controls-and-validation) · Video coming soon
+Lesson 21 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/21-form-controls-and-validation)
+
+[![Watch the video: Form controls and validation](figures/video.jpg)](https://www.youtube.com/watch?v=Z8wTsQJxKXs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Z8wTsQJxKXs)** · 14 min · available from 16 January 2027, 12:00 UTC
 
 > In this lesson you'll use the right input type for each kind of data, group fields, and let the browser validate input before any code runs.
+
 ## What you'll learn
 
 - Pick the input `type` that matches the data: email, number, date, password

@@ -1,8 +1,13 @@
 # HTTPS and TLS
 
-Lesson 7 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/07-https-and-tls) · Video coming soon
+Lesson 7 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/07-https-and-tls)
+
+[![Watch the video: HTTPS and TLS](figures/video.jpg)](https://www.youtube.com/watch?v=jDJCcOE1vs4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=jDJCcOE1vs4)** · 14 min · available from 6 January 2027, 00:00 UTC
 
 > In this lesson you'll learn what the padlock really means, how encryption and certificates protect a connection, and what HTTPS does not protect you from.
+
 ## What you'll learn
 
 - Explain what plain HTTP exposes to every machine on the road

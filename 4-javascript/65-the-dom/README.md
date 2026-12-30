@@ -1,8 +1,13 @@
 # The DOM
 
-Lesson 65 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/65-the-dom) · Video coming soon
+Lesson 65 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/65-the-dom)
+
+[![Watch the video: The DOM](figures/video.jpg)](https://www.youtube.com/watch?v=ycit99Q9t88)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=ycit99Q9t88)** · 15 min · available from 14 February 2027, 12:00 UTC
 
 > In this lesson you'll see the page as a tree JavaScript can read, then select, walk, and change elements in it.
+
 ## What you'll learn
 
 - Describe the DOM as a tree of objects the browser builds from your HTML

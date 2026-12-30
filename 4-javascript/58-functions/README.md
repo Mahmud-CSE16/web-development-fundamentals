@@ -1,8 +1,13 @@
 # Functions
 
-Lesson 58 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/58-functions) · Video coming soon
+Lesson 58 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/58-functions)
+
+[![Watch the video: Functions](figures/video.jpg)](https://www.youtube.com/watch?v=bZDi7rdu63A)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=bZDi7rdu63A)** · 14 min · available from 11 February 2027, 00:00 UTC
 
 > In this lesson you'll wrap steps in a named function, pass values in, get a result back, and understand why functions exist.
+
 ## What you'll learn
 
 - Wrap a set of steps in a named function and call it

@@ -1,8 +1,13 @@
 # Unions and narrowing
 
-Lesson 87 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/87-unions-and-narrowing) · Video coming soon
+Lesson 87 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/87-unions-and-narrowing)
+
+[![Watch the video: Unions and narrowing](figures/video.jpg)](https://www.youtube.com/watch?v=NI_trv7Cwx8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=NI_trv7Cwx8)** · 15 min · available from 1 March 2027, 00:00 UTC
 
 > In this lesson you'll model values that can be one of several things, narrow them safely, and see why unions usually replace enums.
+
 ## What you'll learn
 
 - Write a union type for a value that can be one of several types

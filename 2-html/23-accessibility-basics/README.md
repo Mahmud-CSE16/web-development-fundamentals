@@ -1,8 +1,13 @@
 # Accessibility basics
 
-Lesson 23 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/23-accessibility-basics) · Video coming soon
+Lesson 23 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/23-accessibility-basics)
+
+[![Watch the video: Accessibility basics](figures/video.jpg)](https://www.youtube.com/watch?v=4Upx5M-mS4A)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=4Upx5M-mS4A)** · 14 min · available from 17 January 2027, 12:00 UTC
 
 > In this lesson you'll make a page usable with a keyboard and a screen reader using landmarks, labels, alt text, and skip links, and learn the first rule of ARIA.
+
 ## What you'll learn
 
 - Explain what the accessibility tree is and who depends on it

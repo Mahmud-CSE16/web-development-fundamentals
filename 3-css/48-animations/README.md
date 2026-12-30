@@ -1,8 +1,13 @@
 # Animations
 
-Lesson 48 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/48-animations) · Video coming soon
+Lesson 48 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/48-animations)
+
+[![Watch the video: Animations](figures/video.jpg)](https://www.youtube.com/watch?v=zpkwIP9BMMs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=zpkwIP9BMMs)** · 15 min · available from 2 February 2027, 12:00 UTC
 
 > In this lesson you'll write keyframe animations, control their timing, and respect visitors who ask for less motion.
+
 ## What you'll learn
 
 - Write a keyframe animation with `@keyframes` and attach it to an element

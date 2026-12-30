@@ -1,8 +1,13 @@
 # Backend paths and your roadmap
 
-Lesson 102 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/102-backend-paths-and-roadmap) · Video coming soon
+Lesson 102 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/102-backend-paths-and-roadmap)
+
+[![Watch the video: Backend paths and your roadmap](figures/video.jpg)](https://www.youtube.com/watch?v=5RDIsj5cgYs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=5RDIsj5cgYs)** · 12 min · available from 11 March 2027, 12:00 UTC
 
 > In this lesson you'll see what a backend adds, compare the common paths, and leave with an ordered plan for what to learn next.
+
 ## What you'll learn
 
 - Explain what a backend adds that a browser cannot do alone

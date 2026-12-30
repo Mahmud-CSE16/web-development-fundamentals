@@ -1,8 +1,13 @@
 # Flexbox in practice
 
-Lesson 38 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/38-flexbox-in-practice) · Video coming soon
+Lesson 38 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/38-flexbox-in-practice)
+
+[![Watch the video: Flexbox in practice](figures/video.jpg)](https://www.youtube.com/watch?v=OlZKecWMviU)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=OlZKecWMviU)** · 14 min · available from 28 January 2027, 12:00 UTC
 
 > In this lesson you'll control how items grow, shrink, and wrap, and build a navigation bar and a row of cards.
+
 ## What you'll learn
 
 - Let items take up leftover space with `flex-grow`

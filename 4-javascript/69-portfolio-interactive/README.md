@@ -1,8 +1,13 @@
 # Portfolio project: making it interactive
 
-Lesson 69 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/69-portfolio-interactive) · Video coming soon
+Lesson 69 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/69-portfolio-interactive)
+
+[![Watch the video: Portfolio project: making it interactive](figures/video.jpg)](https://www.youtube.com/watch?v=lM7ycOBQOiA)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=lM7ycOBQOiA)** · 18 min · available from 16 February 2027, 12:00 UTC
 
 > In this lesson you'll bring your portfolio to life with a theme switch, project cards built from data, a filter, and a contact form that checks its input.
+
 ## What you'll learn
 
 - Switch the whole page to a designed dark theme by toggling one class

@@ -1,8 +1,13 @@
 # Array methods
 
-Lesson 62 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/62-array-methods) · Video coming soon
+Lesson 62 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/62-array-methods)
+
+[![Watch the video: Array methods](figures/video.jpg)](https://www.youtube.com/watch?v=mwar1pMq8S0)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=mwar1pMq8S0)** · 15 min · available from 13 February 2027, 00:00 UTC
 
 > In this lesson you'll transform, filter, total, search, and sort lists with map, filter, reduce, find, and sort.
+
 ## What you'll learn
 
 - Transform every item of an array with `map`

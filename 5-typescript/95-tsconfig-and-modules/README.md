@@ -1,8 +1,13 @@
 # tsconfig and modules
 
-Lesson 95 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/95-tsconfig-and-modules) · Video coming soon
+Lesson 95 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/95-tsconfig-and-modules)
+
+[![Watch the video: tsconfig and modules](figures/video.jpg)](https://www.youtube.com/watch?v=FytSds1TTck)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=FytSds1TTck)** · 14 min · available from 5 March 2027, 00:00 UTC
 
 > In this lesson you'll configure a TypeScript project, and use libraries that ship their own types or need them installed.
+
 ## What you'll learn
 
 - Put a project's compiler options in `tsconfig.json` and run `tsc` with no arguments

@@ -1,8 +1,13 @@
 # Your first HTML page
 
-Lesson 12 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/12-first-html-page) · Video coming soon
+Lesson 12 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/12-first-html-page)
+
+[![Watch the video: Your first HTML page](figures/video.jpg)](https://www.youtube.com/watch?v=Q81l8_fVUdM)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Q81l8_fVUdM)** · 14 min · available from 12 January 2027, 00:00 UTC
 
 > In this lesson you'll write a complete HTML document by hand and learn what every required line does, including elements, attributes, comments, and entities.
+
 ## What you'll learn
 
 - Explain what HTML is and what a tag does

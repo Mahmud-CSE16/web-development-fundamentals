@@ -1,8 +1,13 @@
 # Display and normal flow
 
-Lesson 35 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/35-display-and-normal-flow) · Video coming soon
+Lesson 35 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/35-display-and-normal-flow)
+
+[![Watch the video: Display and normal flow](figures/video.jpg)](https://www.youtube.com/watch?v=lJKaaD9J_QY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=lJKaaD9J_QY)** · 13 min · available from 27 January 2027, 00:00 UTC
 
 > In this lesson you'll learn how the browser lays out a page before you touch anything, and how block, inline, and inline-block change it.
+
 ## What you'll learn
 
 - Describe how the browser places boxes before you write any layout CSS

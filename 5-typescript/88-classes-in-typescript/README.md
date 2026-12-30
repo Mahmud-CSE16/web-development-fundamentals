@@ -1,8 +1,13 @@
 # Classes in TypeScript
 
-Lesson 88 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/88-classes-in-typescript) · Video coming soon
+Lesson 88 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/88-classes-in-typescript)
+
+[![Watch the video: Classes in TypeScript](figures/video.jpg)](https://www.youtube.com/watch?v=bBgPq8y3lVY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=bBgPq8y3lVY)** · 15 min · available from 1 March 2027, 12:00 UTC
 
 > In this lesson you'll add access modifiers, readonly fields, and interfaces to classes, and learn which syntax Node can run directly.
+
 ## What you'll learn
 
 - Declare the fields of a class with their types

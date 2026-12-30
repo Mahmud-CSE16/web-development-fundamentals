@@ -1,8 +1,13 @@
 # Objects, maps, and sets
 
-Lesson 63 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/63-objects-maps-and-sets) · Video coming soon
+Lesson 63 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/63-objects-maps-and-sets)
+
+[![Watch the video: Objects, maps, and sets](figures/video.jpg)](https://www.youtube.com/watch?v=j8iNjvmgyGs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=j8iNjvmgyGs)** · 14 min · available from 13 February 2027, 12:00 UTC
 
 > In this lesson you'll group related values in an object, and use Map and Set when an object is the wrong fit.
+
 ## What you'll learn
 
 - Group related values in an object and read them with dot and bracket notation

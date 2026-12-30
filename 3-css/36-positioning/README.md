@@ -1,8 +1,13 @@
 # Positioning
 
-Lesson 36 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/36-positioning) · Video coming soon
+Lesson 36 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/36-positioning)
+
+[![Watch the video: Positioning](figures/video.jpg)](https://www.youtube.com/watch?v=KiO8OyQJW58)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=KiO8OyQJW58)** · 14 min · available from 27 January 2027, 12:00 UTC
 
 > In this lesson you'll take elements out of the flow with relative, absolute, fixed, and sticky positioning, and control what sits on top with z-index.
+
 ## What you'll learn
 
 - Place an element at an exact spot inside its parent with `absolute` and `relative`

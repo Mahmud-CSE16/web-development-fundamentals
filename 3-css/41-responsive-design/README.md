@@ -1,8 +1,13 @@
 # Responsive design
 
-Lesson 41 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/41-responsive-design) · Video coming soon
+Lesson 41 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/41-responsive-design)
+
+[![Watch the video: Responsive design](figures/video.jpg)](https://www.youtube.com/watch?v=31Y7A97ebnc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=31Y7A97ebnc)** · 14 min · available from 30 January 2027, 00:00 UTC
 
 > In this lesson you'll make one page work from a phone to a wide monitor, with mobile-first styles, media queries, and images that adapt.
+
 ## What you'll learn
 
 - Explain what the viewport meta tag does and why every page needs it

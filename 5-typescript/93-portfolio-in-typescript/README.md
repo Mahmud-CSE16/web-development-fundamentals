@@ -1,8 +1,13 @@
 # Portfolio project: converting to TypeScript
 
-Lesson 93 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/93-portfolio-in-typescript) · Video coming soon
+Lesson 93 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/93-portfolio-in-typescript)
+
+[![Watch the video: Portfolio project: converting to TypeScript](figures/video.jpg)](https://www.youtube.com/watch?v=1jb8veUyEDA)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=1jb8veUyEDA)** · 16 min · available from 4 March 2027, 00:00 UTC
 
 > In this lesson you'll convert your portfolio's script to TypeScript, type the project data, and let the compiler find the mistakes for you.
+
 ## What you'll learn
 
 - Convert a working script to TypeScript by renaming it and reading the compiler's list

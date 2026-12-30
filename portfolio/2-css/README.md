@@ -14,7 +14,7 @@ In this step you'll turn your plain portfolio page into a designed one with colo
 ## Learn it
 
 - Written lesson: [Portfolio project: styled and responsive](https://hexcursion.com/courses/web-development-fundamentals/42-portfolio-styled-and-responsive)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=m4Q78w_aFoY), available from 30 January 2027, 12:00 UTC
 
 ## What changed since the last step
 

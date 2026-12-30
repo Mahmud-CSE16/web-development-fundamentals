@@ -1,8 +1,13 @@
 # Deploying a website
 
-Lesson 98 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/98-deploying-a-website) · Video coming soon
+Lesson 98 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/98-deploying-a-website)
+
+[![Watch the video: Deploying a website](figures/video.jpg)](https://www.youtube.com/watch?v=CZQ8XsyW5Q4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=CZQ8XsyW5Q4)** · 14 min · available from 9 March 2027, 12:00 UTC
 
 > In this lesson you'll put your portfolio on the internet with a domain and HTTPS, and see every idea from the first part of the course at work.
+
 ## What you'll learn
 
 - Explain what deploying means and what a host does

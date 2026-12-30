@@ -1,8 +1,13 @@
 # Classes, this, and inheritance
 
-Lesson 70 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/70-classes-this-and-inheritance) · Video coming soon
+Lesson 70 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/70-classes-this-and-inheritance)
+
+[![Watch the video: Classes, this, and inheritance](figures/video.jpg)](https://www.youtube.com/watch?v=7GyeYzmqAXU)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=7GyeYzmqAXU)** · 16 min · available from 17 February 2027, 00:00 UTC
 
 > In this lesson you'll define a class, create objects from it, extend it, and understand what this refers to.
+
 ## What you'll learn
 
 - Define a class with a constructor and methods, and create objects from it with `new`

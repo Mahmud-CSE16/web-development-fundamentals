@@ -1,8 +1,13 @@
 # Grid in practice
 
-Lesson 40 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/40-grid-in-practice) · Video coming soon
+Lesson 40 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/40-grid-in-practice)
+
+[![Watch the video: Grid in practice](figures/video.jpg)](https://www.youtube.com/watch?v=4XDfZQy6Muo)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=4XDfZQy6Muo)** · 14 min · available from 29 January 2027, 12:00 UTC
 
 > In this lesson you'll build whole-page layouts with named areas, responsive tracks that need no media query, and subgrid.
+
 ## What you'll learn
 
 - Draw a whole-page layout with `grid-template-areas` and named items

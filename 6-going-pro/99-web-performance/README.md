@@ -1,8 +1,13 @@
 # Web performance
 
-Lesson 99 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/99-web-performance) · Video coming soon
+Lesson 99 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/99-web-performance)
+
+[![Watch the video: Web performance](figures/video.jpg)](https://www.youtube.com/watch?v=Xy9jJLrosh8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Xy9jJLrosh8)** · 14 min · available from 10 March 2027, 00:00 UTC
 
 > In this lesson you'll measure a page with Lighthouse, read the Core Web Vitals, and fix the usual causes of a slow page.
+
 ## What you'll learn
 
 - Name the three Core Web Vitals and say what each one measures

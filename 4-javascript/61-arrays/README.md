@@ -1,8 +1,13 @@
 # Arrays
 
-Lesson 61 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/61-arrays) · Video coming soon
+Lesson 61 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/61-arrays)
+
+[![Watch the video: Arrays](figures/video.jpg)](https://www.youtube.com/watch?v=I0pexpkqJIs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=I0pexpkqJIs)** · 12 min · available from 12 February 2027, 12:00 UTC
 
 > In this lesson you'll keep a list of values in an array, read and change items, and loop over them.
+
 ## What you'll learn
 
 - Keep a list of values in one array

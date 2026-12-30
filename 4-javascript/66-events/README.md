@@ -1,8 +1,13 @@
 # Events
 
-Lesson 66 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/66-events) · Video coming soon
+Lesson 66 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/66-events)
+
+[![Watch the video: Events](figures/video.jpg)](https://www.youtube.com/watch?v=RucH3H8Acug)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=RucH3H8Acug)** · 14 min · available from 15 February 2027, 00:00 UTC
 
 > In this lesson you'll respond to clicks, key presses, and input, and understand how an event travels through the page.
+
 ## What you'll learn
 
 - Run code when a visitor clicks, types, or presses a key, with `addEventListener`

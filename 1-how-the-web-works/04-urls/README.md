@@ -1,8 +1,13 @@
 # URLs: the anatomy of a web address
 
-Lesson 4 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/04-urls) · Video coming soon
+Lesson 4 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/04-urls)
+
+[![Watch the video: URLs: the anatomy of a web address](figures/video.jpg)](https://www.youtube.com/watch?v=7TrIRuw0o58)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=7TrIRuw0o58)** · 11 min · available from 4 January 2027, 12:00 UTC
 
 > In this lesson you'll take a web address apart into scheme, host, port, path, query, and fragment, so you can read any link and know exactly what it asks for.
+
 ## What you'll learn
 
 - Name the six parts of a URL and say what each one is for

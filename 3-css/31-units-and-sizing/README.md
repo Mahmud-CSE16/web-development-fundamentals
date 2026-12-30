@@ -1,8 +1,13 @@
 # Units and sizing
 
-Lesson 31 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/31-units-and-sizing) · Video coming soon
+Lesson 31 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/31-units-and-sizing)
+
+[![Watch the video: Units and sizing](figures/video.jpg)](https://www.youtube.com/watch?v=oeVs4ebCuek)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=oeVs4ebCuek)** · 15 min · available from 25 January 2027, 00:00 UTC
 
 > In this lesson you'll choose between px, rem, em, percent, and viewport units, set limits with clamp, and handle content that overflows its box.
+
 ## What you'll learn
 
 - Choose between `px`, `rem`, `em`, percent, and viewport units for a given job

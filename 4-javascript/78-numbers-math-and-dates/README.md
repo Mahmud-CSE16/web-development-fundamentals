@@ -1,8 +1,13 @@
 # Numbers, math, and dates
 
-Lesson 78 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/78-numbers-math-and-dates) · Video coming soon
+Lesson 78 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/78-numbers-math-and-dates)
+
+[![Watch the video: Numbers, math, and dates](figures/video.jpg)](https://www.youtube.com/watch?v=MQ-WCz64UGk)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=MQ-WCz64UGk)** · 15 min · available from 21 February 2027, 00:00 UTC
 
 > In this lesson you'll handle number precision, use Math, work with dates, and format both for any language.
+
 ## What you'll learn
 
 - Explain why `0.1 + 0.2` is not exactly `0.3`, and add money safely

@@ -1,8 +1,13 @@
 # The head and meta tags
 
-Lesson 22 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/22-the-head-and-meta-tags) · Video coming soon
+Lesson 22 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/22-the-head-and-meta-tags)
+
+[![Watch the video: The head and meta tags](figures/video.jpg)](https://www.youtube.com/watch?v=FNmGdMoxgwQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=FNmGdMoxgwQ)** · 13 min · available from 17 January 2027, 00:00 UTC
 
 > In this lesson you'll fill in the part of the page nobody sees: title, character set, viewport, icon, and the tags that control how a link looks when shared.
+
 ## What you'll learn
 
 - Explain what belongs in the head and who reads it

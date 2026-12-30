@@ -1,8 +1,13 @@
 # Portfolio project: styled and responsive
 
-Lesson 42 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/42-portfolio-styled-and-responsive) · Video coming soon
+Lesson 42 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/42-portfolio-styled-and-responsive)
+
+[![Watch the video: Portfolio project: styled and responsive](figures/video.jpg)](https://www.youtube.com/watch?v=m4Q78w_aFoY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=m4Q78w_aFoY)** · 17 min · available from 30 January 2027, 12:00 UTC
 
 > In this lesson you'll turn your plain portfolio page into a designed one with color, type, a flexbox header, and a grid of cards that works from a phone to a wide screen.
+
 ## What you'll learn
 
 - Turn a design into a short list of decisions: a palette, a type scale, and a spacing scale

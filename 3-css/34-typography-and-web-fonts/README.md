@@ -1,8 +1,13 @@
 # Typography and web fonts
 
-Lesson 34 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/34-typography-and-web-fonts) · Video coming soon
+Lesson 34 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/34-typography-and-web-fonts)
+
+[![Watch the video: Typography and web fonts](figures/video.jpg)](https://www.youtube.com/watch?v=hOS-aEBDRyM)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=hOS-aEBDRyM)** · 14 min · available from 26 January 2027, 12:00 UTC
 
 > In this lesson you'll set type that is comfortable to read, with font stacks, sizes, line height, and alignment, and load a web font properly.
+
 ## What you'll learn
 
 - Write a font stack that still works when your first choice is missing

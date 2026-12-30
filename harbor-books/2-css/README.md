@@ -15,7 +15,7 @@ In this step you'll style the bookshop site from bare HTML into a responsive des
 ## Learn it
 
 - Written lesson: [Project: a responsive website](https://hexcursion.com/courses/web-development-fundamentals/51-project-responsive-site)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=8PLBGOBj2HA), available from 4 February 2027, 00:00 UTC
 
 ## What changed since the last step
 

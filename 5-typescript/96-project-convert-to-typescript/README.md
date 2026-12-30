@@ -1,8 +1,13 @@
 # Project: converting to TypeScript
 
-Lesson 96 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/96-project-convert-to-typescript) · Video coming soon
+Lesson 96 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/96-project-convert-to-typescript)
+
+[![Watch the video: Project: converting to TypeScript](figures/video.jpg)](https://www.youtube.com/watch?v=SsUdkrDQ_5w)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=SsUdkrDQ_5w)** · 17 min · available from 5 March 2027, 12:00 UTC
 
 > In this lesson you'll migrate the bookshop app from JavaScript to TypeScript one file at a time.
+
 ## What you'll learn
 
 - Turn a JavaScript project into a TypeScript project without changing a line of code

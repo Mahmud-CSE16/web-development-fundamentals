@@ -1,8 +1,13 @@
 # Promises
 
-Lesson 74 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/74-promises) · Video coming soon
+Lesson 74 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/74-promises)
+
+[![Watch the video: Promises](figures/video.jpg)](https://www.youtube.com/watch?v=bOM1iQJj3EI)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=bOM1iQJj3EI)** · 14 min · available from 19 February 2027, 00:00 UTC
 
 > In this lesson you'll work with values that arrive later, chain steps, and run several at once.
+
 ## What you'll learn
 
 - Explain what a promise is and name its three states

@@ -1,8 +1,13 @@
 # The cascade, specificity, and inheritance
 
-Lesson 29 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/29-cascade-specificity-inheritance) · Video coming soon
+Lesson 29 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/29-cascade-specificity-inheritance)
+
+[![Watch the video: The cascade, specificity, and inheritance](figures/video.jpg)](https://www.youtube.com/watch?v=k_NEXX36s48)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=k_NEXX36s48)** · 15 min · available from 24 January 2027, 00:00 UTC
 
 > In this lesson you'll learn why one rule beats another, how specificity is scored, and what children inherit, so a style that will not apply stops being a mystery.
+
 ## What you'll learn
 
 - Explain how the browser picks one value when several rules disagree

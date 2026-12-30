@@ -1,8 +1,13 @@
 # Generics
 
-Lesson 89 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/89-generics) · Video coming soon
+Lesson 89 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/89-generics)
+
+[![Watch the video: Generics](figures/video.jpg)](https://www.youtube.com/watch?v=8fYxKW2vstE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=8fYxKW2vstE)** · 14 min · available from 2 March 2027, 00:00 UTC
 
 > In this lesson you'll write functions and types that work for any type without losing safety.
+
 ## What you'll learn
 
 - Explain what a type parameter is and why a union cannot replace it

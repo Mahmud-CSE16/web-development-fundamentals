@@ -1,8 +1,13 @@
 # Welcome and course overview
 
-Lesson 1 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/01-welcome) · Video coming soon
+Lesson 1 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/01-welcome)
+
+[![Watch the video: Welcome and course overview](figures/video.jpg)](https://www.youtube.com/watch?v=_jbO6jZeGO4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=_jbO6jZeGO4)** · 11 min · available from 3 January 2027, 00:00 UTC
 
 > In this lesson you'll see what you'll be able to build by the end, how the six parts of the course fit together, and how to work through each lesson so it sticks.
+
 ## What you'll learn
 
 - Know what you will be able to build by the end of this course

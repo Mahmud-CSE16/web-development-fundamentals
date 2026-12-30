@@ -1,8 +1,13 @@
 # Dialog, details, and popover
 
-Lesson 25 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/25-dialog-details-and-popover) · Video coming soon
+Lesson 25 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/25-dialog-details-and-popover)
+
+[![Watch the video: Dialog, details, and popover](figures/video.jpg)](https://www.youtube.com/watch?v=D3v8rth1qQQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=D3v8rth1qQQ)** · 13 min · available from 18 January 2027, 12:00 UTC
 
 > In this lesson you'll build a modal, a collapsible section, and a popover with HTML alone, no JavaScript needed.
+
 ## What you'll learn
 
 - Build a section that opens and closes with `details` and `summary`

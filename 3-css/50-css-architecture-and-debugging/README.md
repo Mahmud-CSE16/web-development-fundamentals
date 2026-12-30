@@ -1,8 +1,13 @@
 # Organizing and debugging CSS
 
-Lesson 50 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/50-css-architecture-and-debugging) · Video coming soon
+Lesson 50 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/50-css-architecture-and-debugging)
+
+[![Watch the video: Organizing and debugging CSS](figures/video.jpg)](https://www.youtube.com/watch?v=oV1XxQYZ6aw)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=oV1XxQYZ6aw)** · 15 min · available from 3 February 2027, 12:00 UTC
 
 > In this lesson you'll name and organize styles so they stay manageable, find problems with the developer tools, and see where Tailwind and Sass fit.
+
 ## What you'll learn
 
 - Name classes so that a rule styles one component and nothing else

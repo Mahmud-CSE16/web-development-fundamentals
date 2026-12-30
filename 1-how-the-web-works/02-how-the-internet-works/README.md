@@ -1,8 +1,13 @@
 # How the internet works
 
-Lesson 2 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/02-how-the-internet-works) · Video coming soon
+Lesson 2 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/02-how-the-internet-works)
+
+[![Watch the video: How the internet works](figures/video.jpg)](https://www.youtube.com/watch?v=5aPYuLgD-xQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=5aPYuLgD-xQ)** · 11 min · available from 3 January 2027, 12:00 UTC
 
 > In this lesson you'll follow a message from your device to a computer on the other side of the world, and learn what clients, servers, IP addresses, and packets are, because every website you build travels this road.
+
 ## What you'll learn
 
 - Explain the difference between a client and a server

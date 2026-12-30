@@ -1,8 +1,13 @@
 # Web security basics
 
-Lesson 100 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/100-web-security-basics) · Video coming soon
+Lesson 100 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/100-web-security-basics)
+
+[![Watch the video: Web security basics](figures/video.jpg)](https://www.youtube.com/watch?v=_vCD4OsNJ70)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=_vCD4OsNJ70)** · 14 min · available from 10 March 2027, 12:00 UTC
 
 > In this lesson you'll learn how cross-site scripting and request forgery work, what CORS is, and the habits that prevent them.
+
 ## What you'll learn
 
 - Explain why text from outside your code must never be trusted

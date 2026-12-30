@@ -1,8 +1,13 @@
 # How CSS works
 
-Lesson 27 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/27-how-css-works) · Video coming soon
+Lesson 27 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/27-how-css-works)
+
+[![Watch the video: How CSS works](figures/video.jpg)](https://www.youtube.com/watch?v=RxxcnplKCKY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=RxxcnplKCKY)** · 15 min · available from 23 January 2027, 00:00 UTC
 
 > In this lesson you'll attach a stylesheet to a page, write your first rules, and understand how a selector, a property, and a value fit together.
+
 ## What you'll learn
 
 - Explain what CSS is for and why it lives apart from the HTML

@@ -1,8 +1,13 @@
 # Styling forms, links, and lists
 
-Lesson 45 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/45-styling-forms-links-and-lists) · Video coming soon
+Lesson 45 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/45-styling-forms-links-and-lists)
+
+[![Watch the video: Styling forms, links, and lists](figures/video.jpg)](https://www.youtube.com/watch?v=n9DEL1NqYeU)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=n9DEL1NqYeU)** · 15 min · available from 1 February 2027, 00:00 UTC
 
 > In this lesson you'll style links, lists, inputs, and buttons, keep focus visible, and build a navigation bar.
+
 ## What you'll learn
 
 - Style a link in each of its states without hiding that it is a link

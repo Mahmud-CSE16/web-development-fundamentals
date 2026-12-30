@@ -15,7 +15,7 @@ In this step you'll convert your portfolio's script to TypeScript, type the proj
 ## Learn it
 
 - Written lesson: [Portfolio project: converting to TypeScript](https://hexcursion.com/courses/web-development-fundamentals/93-portfolio-in-typescript)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=1jb8veUyEDA), available from 4 March 2027, 00:00 UTC
 
 ## What changed since the last step
 

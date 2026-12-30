@@ -1,8 +1,13 @@
 # DNS and domain names
 
-Lesson 3 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/03-dns-and-domain-names) · Video coming soon
+Lesson 3 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/03-dns-and-domain-names)
+
+[![Watch the video: DNS and domain names](figures/video.jpg)](https://www.youtube.com/watch?v=Q7DWCDuuKSE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Q7DWCDuuKSE)** · 11 min · available from 4 January 2027, 00:00 UTC
 
 > In this lesson you'll learn how a name like example.com becomes a numeric address, step by step, so that what happens when you type a URL stops being a mystery.
+
 ## What you'll learn
 
 - Explain why the internet needs names as well as addresses

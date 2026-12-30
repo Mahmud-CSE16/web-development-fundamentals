@@ -1,8 +1,13 @@
 # Variables and types
 
-Lesson 53 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/53-variables-and-types) · Video coming soon
+Lesson 53 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/53-variables-and-types)
+
+[![Watch the video: Variables and types](figures/video.jpg)](https://www.youtube.com/watch?v=Iyq9zR-trOc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Iyq9zR-trOc)** · 14 min · available from 8 February 2027, 12:00 UTC
 
 > In this lesson you'll store values with let and const and meet the basic types every program is built from.
+
 ## What you'll learn
 
 - Store a value under a name with `const` and `let`

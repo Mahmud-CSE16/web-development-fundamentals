@@ -1,8 +1,13 @@
 # Arrow functions and callbacks
 
-Lesson 59 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/59-arrow-functions-and-callbacks) · Video coming soon
+Lesson 59 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/59-arrow-functions-and-callbacks)
+
+[![Watch the video: Arrow functions and callbacks](figures/video.jpg)](https://www.youtube.com/watch?v=aNvW2br2GDk)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=aNvW2br2GDk)** · 14 min · available from 11 February 2027, 12:00 UTC
 
 > In this lesson you'll write short arrow functions and pass one function to another, the pattern most of JavaScript is built on.
+
 ## What you'll learn
 
 - Store a function in a variable and call it through that name

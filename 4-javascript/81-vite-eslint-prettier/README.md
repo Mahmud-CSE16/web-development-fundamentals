@@ -1,8 +1,13 @@
 # Vite, ESLint, and Prettier
 
-Lesson 81 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/81-vite-eslint-prettier) · Video coming soon
+Lesson 81 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/81-vite-eslint-prettier)
+
+[![Watch the video: Vite, ESLint, and Prettier](figures/video.jpg)](https://www.youtube.com/watch?v=TeL_EhCySdc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=TeL_EhCySdc)** · 14 min · available from 22 February 2027, 12:00 UTC
 
 > In this lesson you'll set up the tools a real project uses: a development server and build, a linter, and a formatter.
+
 ## What you'll learn
 
 - Say what a development server, a build, a linter, and a formatter each do

@@ -1,8 +1,13 @@
 # Object types and interfaces
 
-Lesson 86 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/86-object-types-and-interfaces) · Video coming soon
+Lesson 86 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/86-object-types-and-interfaces)
+
+[![Watch the video: Object types and interfaces](figures/video.jpg)](https://www.youtube.com/watch?v=m3s71skiEW4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=m3s71skiEW4)** · 14 min · available from 28 February 2027, 12:00 UTC
 
 > In this lesson you'll describe the shape of an object, and choose between an interface and a type alias.
+
 ## What you'll learn
 
 - Describe the shape of an object: its property names and the type of each

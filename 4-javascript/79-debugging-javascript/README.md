@@ -1,8 +1,13 @@
 # Debugging JavaScript
 
-Lesson 79 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/79-debugging-javascript) · Video coming soon
+Lesson 79 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/79-debugging-javascript)
+
+[![Watch the video: Debugging JavaScript](figures/video.jpg)](https://www.youtube.com/watch?v=YkXYqxehZXE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=YkXYqxehZXE)** · 12 min · available from 21 February 2027, 12:00 UTC
 
 > In this lesson you'll pause running code with breakpoints, step through it, and inspect requests in the developer tools.
+
 ## What you'll learn
 
 - Follow a fixed routine when code does something you did not expect

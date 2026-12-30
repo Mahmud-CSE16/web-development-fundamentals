@@ -1,8 +1,13 @@
 # Setup and your first request
 
-Lesson 11 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/11-setup-and-first-request) · Video coming soon
+Lesson 11 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/11-setup-and-first-request)
+
+[![Watch the video: Setup and your first request](figures/video.jpg)](https://www.youtube.com/watch?v=d3EZb1RB-Pk)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=d3EZb1RB-Pk)** · 16 min · available from 8 January 2027, 00:00 UTC
 
 > In this lesson you'll install an editor and Node, open the browser's developer tools, run a local server, and trace one request from click to page.
+
 ## What you'll learn
 
 - Install a code editor and Node, and check that both work

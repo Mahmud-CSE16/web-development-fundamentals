@@ -1,8 +1,13 @@
 # Audio, video, and iframes
 
-Lesson 16 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/16-audio-video-and-iframes) · Video coming soon
+Lesson 16 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/16-audio-video-and-iframes)
+
+[![Watch the video: Audio, video, and iframes](figures/video.jpg)](https://www.youtube.com/watch?v=9L_5FG7UU3s)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=9L_5FG7UU3s)** · 14 min · available from 14 January 2027, 00:00 UTC
 
 > In this lesson you'll embed audio, video with captions, and content from other sites, and know what each one costs your page.
+
 ## What you'll learn
 
 - Add a sound file and a video file that a visitor can play

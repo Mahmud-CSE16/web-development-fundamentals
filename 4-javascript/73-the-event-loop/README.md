@@ -1,8 +1,13 @@
 # The event loop
 
-Lesson 73 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/73-the-event-loop) · Video coming soon
+Lesson 73 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/73-the-event-loop)
+
+[![Watch the video: The event loop](figures/video.jpg)](https://www.youtube.com/watch?v=dORY-0e7Lfs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=dORY-0e7Lfs)** · 14 min · available from 18 February 2027, 12:00 UTC
 
 > In this lesson you'll see how JavaScript handles timers and waiting without freezing the page.
+
 ## What you'll learn
 
 - Describe the call stack and how function calls go on and come off it

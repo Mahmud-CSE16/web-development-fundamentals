@@ -1,8 +1,13 @@
 # Images
 
-Lesson 15 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/15-images) · Video coming soon
+Lesson 15 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/15-images)
+
+[![Watch the video: Images](figures/video.jpg)](https://www.youtube.com/watch?v=_YMdVvJQ_j8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=_YMdVvJQ_j8)** · 14 min · available from 13 January 2027, 12:00 UTC
 
 > In this lesson you'll add images that load fast and make sense without being seen, using alt text, modern formats, responsive sources, and lazy loading.
+
 ## What you'll learn
 
 - Put an image on a page with `img`, `src`, and `alt`

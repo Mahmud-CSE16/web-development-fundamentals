@@ -1,8 +1,13 @@
 # Conditionals
 
-Lesson 56 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/56-conditionals) · Video coming soon
+Lesson 56 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/56-conditionals)
+
+[![Watch the video: Conditionals](figures/video.jpg)](https://www.youtube.com/watch?v=KRBCYklA6pw)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=KRBCYklA6pw)** · 14 min · available from 10 February 2027, 00:00 UTC
 
 > In this lesson you'll make code choose between paths with if, else, switch, and the ternary operator, and learn which values count as true.
+
 ## What you'll learn
 
 - Run code only when a condition is true, with `if`, `else`, and `else if`

@@ -1,8 +1,13 @@
 # Choosing a frontend framework
 
-Lesson 101 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/101-choosing-a-frontend-framework) · Video coming soon
+Lesson 101 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/101-choosing-a-frontend-framework)
+
+[![Watch the video: Choosing a frontend framework](figures/video.jpg)](https://www.youtube.com/watch?v=zKPkDz4iCaQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=zKPkDz4iCaQ)** · 12 min · available from 11 March 2027, 00:00 UTC
 
 > In this lesson you'll understand what React, Vue, Svelte, and Angular solve, and how to pick one without regret.
+
 ## What you'll learn
 
 - Explain the problem that every frontend framework solves

@@ -15,7 +15,7 @@ In this step you'll build your first real page, a personal portfolio with an int
 ## Learn it
 
 - Written lesson: [Portfolio project: your own page](https://hexcursion.com/courses/web-development-fundamentals/18-portfolio-html-page)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=2h8KDg2ZXxc), available from 15 January 2027, 00:00 UTC
 
 ## Run it
 

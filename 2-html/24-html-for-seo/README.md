@@ -1,8 +1,13 @@
 # HTML for search engines
 
-Lesson 24 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/24-html-for-seo) · Video coming soon
+Lesson 24 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/24-html-for-seo)
+
+[![Watch the video: HTML for search engines](figures/video.jpg)](https://www.youtube.com/watch?v=dK7RQ3dec30)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=dK7RQ3dec30)** · 14 min · available from 18 January 2027, 00:00 UTC
 
 > In this lesson you'll write the titles, descriptions, headings, and structured data that help a search engine understand a page.
+
 ## What you'll learn
 
 - Describe how a search engine finds, reads, and stores a page

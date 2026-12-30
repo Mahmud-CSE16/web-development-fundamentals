@@ -1,8 +1,13 @@
 # Typing the DOM
 
-Lesson 92 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/92-typing-the-dom) · Video coming soon
+Lesson 92 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/92-typing-the-dom)
+
+[![Watch the video: Typing the DOM](figures/video.jpg)](https://www.youtube.com/watch?v=zXc01_KfPcs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=zXc01_KfPcs)** · 13 min · available from 3 March 2027, 12:00 UTC
 
 > In this lesson you'll type elements and events, and handle the case where an element is not on the page.
+
 ## What you'll learn
 
 - Name the types TypeScript gives to elements, and say why an input has a `value` and a plain element does not

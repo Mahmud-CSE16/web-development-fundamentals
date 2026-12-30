@@ -14,7 +14,7 @@ In this step you'll bring your portfolio to life with a theme switch, project ca
 ## Learn it
 
 - Written lesson: [Portfolio project: making it interactive](https://hexcursion.com/courses/web-development-fundamentals/69-portfolio-interactive)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=lM7ycOBQOiA), available from 16 February 2027, 12:00 UTC
 
 ## What changed since the last step
 

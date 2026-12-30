@@ -1,8 +1,13 @@
 # HTTP status codes
 
-Lesson 6 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/06-http-status-codes) · Video coming soon
+Lesson 6 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/06-http-status-codes)
+
+[![Watch the video: HTTP status codes](figures/video.jpg)](https://www.youtube.com/watch?v=f8sE1yQKbA4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=f8sE1yQKbA4)** · 13 min · available from 5 January 2027, 12:00 UTC
 
 > In this lesson you'll learn the five families of status codes and the dozen you'll meet every week, so a 404 or a 500 tells you where to look.
+
 ## What you'll learn
 
 - Read the status line of any response

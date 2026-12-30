@@ -15,7 +15,7 @@ In this step you'll migrate the bookshop app from JavaScript to TypeScript one f
 ## Learn it
 
 - Written lesson: [Project: converting to TypeScript](https://hexcursion.com/courses/web-development-fundamentals/96-project-convert-to-typescript)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=SsUdkrDQ_5w), available from 5 March 2027, 12:00 UTC
 
 ## What changed since the last step
 

@@ -1,8 +1,13 @@
 # any, unknown, never, and strict mode
 
-Lesson 91 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/91-any-unknown-never-and-strict) · Video coming soon
+Lesson 91 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/91-any-unknown-never-and-strict)
+
+[![Watch the video: any, unknown, never, and strict mode](figures/video.jpg)](https://www.youtube.com/watch?v=yQtvJfLNE9I)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=yQtvJfLNE9I)** · 15 min · available from 3 March 2027, 00:00 UTC
 
 > In this lesson you'll learn why any switches safety off, when to use unknown and never, and how strict mode handles null.
+
 ## What you'll learn
 
 - Explain why `any` switches type checking off, and spot where it gets into your code

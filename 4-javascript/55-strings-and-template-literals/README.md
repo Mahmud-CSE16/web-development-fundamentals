@@ -1,8 +1,13 @@
 # Strings and template literals
 
-Lesson 55 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/55-strings-and-template-literals) · Video coming soon
+Lesson 55 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/55-strings-and-template-literals)
+
+[![Watch the video: Strings and template literals](figures/video.jpg)](https://www.youtube.com/watch?v=uwhqCrwD4Y8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=uwhqCrwD4Y8)** · 14 min · available from 9 February 2027, 12:00 UTC
 
 > In this lesson you'll create, search, and change text, and build strings from values with template literals.
+
 ## What you'll learn
 
 - Build a string from values with a template literal

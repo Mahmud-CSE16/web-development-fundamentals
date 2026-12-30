@@ -1,8 +1,13 @@
 # Custom properties and dark mode
 
-Lesson 46 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/46-custom-properties-and-dark-mode) · Video coming soon
+Lesson 46 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/46-custom-properties-and-dark-mode)
+
+[![Watch the video: Custom properties and dark mode](figures/video.jpg)](https://www.youtube.com/watch?v=LpKdJbnYc4A)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=LpKdJbnYc4A)** · 14 min · available from 1 February 2027, 12:00 UTC
 
 > In this lesson you'll store colors and sizes in variables, and use them to add a dark theme that follows the visitor's system setting.
+
 ## What you'll learn
 
 - Store a color or a size once in a custom property and use it with `var()`

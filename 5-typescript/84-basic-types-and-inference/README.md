@@ -1,8 +1,13 @@
 # Basic types and inference
 
-Lesson 84 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/84-basic-types-and-inference) · Video coming soon
+Lesson 84 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/84-basic-types-and-inference)
+
+[![Watch the video: Basic types and inference](figures/video.jpg)](https://www.youtube.com/watch?v=r9Fs7NeNm8Q)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=r9Fs7NeNm8Q)** · 15 min · available from 27 February 2027, 12:00 UTC
 
 > In this lesson you'll annotate values, arrays, and tuples, and learn how much TypeScript works out without being told.
+
 ## What you'll learn
 
 - Annotate a variable as a `string`, a `number`, or a `boolean`

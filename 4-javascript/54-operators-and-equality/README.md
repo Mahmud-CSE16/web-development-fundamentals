@@ -1,8 +1,13 @@
 # Operators and equality
 
-Lesson 54 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/54-operators-and-equality) · Video coming soon
+Lesson 54 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/54-operators-and-equality)
+
+[![Watch the video: Operators and equality](figures/video.jpg)](https://www.youtube.com/watch?v=1SfsSwH8xB0)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=1SfsSwH8xB0)** · 14 min · available from 9 February 2027, 00:00 UTC
 
 > In this lesson you'll do arithmetic and comparisons, and learn why three equals signs are safer than two.
+
 ## What you'll learn
 
 - Do arithmetic with the six arithmetic operators

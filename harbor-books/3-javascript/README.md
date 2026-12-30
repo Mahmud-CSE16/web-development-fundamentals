@@ -15,7 +15,7 @@ In this step you'll add search, a saved reading list, and a catalog loaded with 
 ## Learn it
 
 - Written lesson: [Project: an interactive web app](https://hexcursion.com/courses/web-development-fundamentals/82-project-interactive-app)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=2KPlzDDl1g8), available from 23 February 2027, 00:00 UTC
 
 ## What changed since the last step
 

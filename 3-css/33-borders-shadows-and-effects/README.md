@@ -1,8 +1,13 @@
 # Borders, shadows, and effects
 
-Lesson 33 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/33-borders-shadows-and-effects) · Video coming soon
+Lesson 33 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/33-borders-shadows-and-effects)
+
+[![Watch the video: Borders, shadows, and effects](figures/video.jpg)](https://www.youtube.com/watch?v=CsTNBbDWCC8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=CsTNBbDWCC8)** · 13 min · available from 26 January 2027, 00:00 UTC
 
 > In this lesson you'll round corners, draw borders and outlines, add shadows, and use opacity and filters without hurting readability.
+
 ## What you'll learn
 
 - Draw a border on all sides of a box or on one side only

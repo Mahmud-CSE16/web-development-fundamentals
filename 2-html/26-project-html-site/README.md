@@ -1,8 +1,13 @@
 # Project: a multi-page website
 
-Lesson 26 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/26-project-html-site) · Video coming soon
+Lesson 26 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/26-project-html-site)
+
+[![Watch the video: Project: a multi-page website](figures/video.jpg)](https://www.youtube.com/watch?v=Ec5ikGpgGZY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Ec5ikGpgGZY)** · 17 min · available from 19 January 2027, 00:00 UTC
 
 > In this lesson you'll build the bookshop site in plain HTML, four linked pages with a form, and validate every one of them.
+
 ## What you'll learn
 
 - Turn a client's brief into a plan of pages, sections, and links

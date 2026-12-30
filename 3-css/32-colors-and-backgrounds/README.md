@@ -1,8 +1,13 @@
 # Colors and backgrounds
 
-Lesson 32 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/32-colors-and-backgrounds) · Video coming soon
+Lesson 32 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/32-colors-and-backgrounds)
+
+[![Watch the video: Colors and backgrounds](figures/video.jpg)](https://www.youtube.com/watch?v=gAgac2xw9ww)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=gAgac2xw9ww)** · 15 min · available from 25 January 2027, 12:00 UTC
 
 > In this lesson you'll write colors in hex, rgb, hsl, and oklch, and add gradients and background images.
+
 ## What you'll learn
 
 - Set text and background colors with `color` and `background-color`

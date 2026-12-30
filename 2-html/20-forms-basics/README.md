@@ -1,8 +1,13 @@
 # Forms: the basics
 
-Lesson 20 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/20-forms-basics) · Video coming soon
+Lesson 20 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/20-forms-basics)
+
+[![Watch the video: Forms: the basics](figures/video.jpg)](https://www.youtube.com/watch?v=XIlRcpMzaQY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=XIlRcpMzaQY)** · 14 min · available from 16 January 2027, 00:00 UTC
 
 > In this lesson you'll build a form with labeled inputs and a submit button, and watch it turn into an HTTP request.
+
 ## What you'll learn
 
 - Build a form with `form`, `label`, `input`, and `button`

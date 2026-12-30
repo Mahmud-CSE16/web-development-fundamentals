@@ -1,8 +1,13 @@
 # Git and GitHub
 
-Lesson 97 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/97-git-and-github) · Video coming soon
+Lesson 97 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/97-git-and-github)
+
+[![Watch the video: Git and GitHub](figures/video.jpg)](https://www.youtube.com/watch?v=lSmZZwRBVM4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=lSmZZwRBVM4)** · 14 min · available from 9 March 2027, 00:00 UTC
 
 > In this lesson you'll save your work as commits, branch, push to GitHub, and open a pull request.
+
 ## What you'll learn
 
 - Explain what a commit is and why Git keeps a history of them

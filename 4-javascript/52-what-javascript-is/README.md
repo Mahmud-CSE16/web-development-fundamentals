@@ -1,8 +1,13 @@
 # What JavaScript is
 
-Lesson 52 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/52-what-javascript-is) · Video coming soon
+Lesson 52 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/52-what-javascript-is)
+
+[![Watch the video: What JavaScript is](figures/video.jpg)](https://www.youtube.com/watch?v=V2unsb81GRw)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=V2unsb81GRw)** · 14 min · available from 8 February 2027, 00:00 UTC
 
 > In this lesson you'll learn what JavaScript does on a page, add your first script, and use the console to see what your code is doing.
+
 ## What you'll learn
 
 - Explain what JavaScript adds to a page that HTML and CSS cannot

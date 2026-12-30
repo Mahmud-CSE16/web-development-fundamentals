@@ -1,8 +1,13 @@
 # Grid: the basics
 
-Lesson 39 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/39-grid-basics) · Video coming soon
+Lesson 39 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/39-grid-basics)
+
+[![Watch the video: Grid: the basics](figures/video.jpg)](https://www.youtube.com/watch?v=51MOuJhrpuI)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=51MOuJhrpuI)** · 13 min · available from 29 January 2027, 00:00 UTC
 
 > In this lesson you'll define rows and columns with CSS grid and place items into them.
+
 ## What you'll learn
 
 - Turn an element into a grid container with `display: grid`

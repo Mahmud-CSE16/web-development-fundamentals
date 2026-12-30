@@ -1,8 +1,13 @@
 # Project: an interactive web app
 
-Lesson 82 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/82-project-interactive-app) · Video coming soon
+Lesson 82 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/82-project-interactive-app)
+
+[![Watch the video: Project: an interactive web app](figures/video.jpg)](https://www.youtube.com/watch?v=2KPlzDDl1g8)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=2KPlzDDl1g8)** · 17 min · available from 23 February 2027, 00:00 UTC
 
 > In this lesson you'll add search, a saved reading list, and a catalog loaded with fetch to the bookshop site.
+
 ## What you'll learn
 
 - Load a catalog from a JSON file with `fetch` and build designed book cards from it

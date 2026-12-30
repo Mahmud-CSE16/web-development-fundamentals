@@ -1,8 +1,13 @@
 # Browser storage
 
-Lesson 77 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/77-browser-storage) · Video coming soon
+Lesson 77 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/77-browser-storage)
+
+[![Watch the video: Browser storage](figures/video.jpg)](https://www.youtube.com/watch?v=giBsd6TpITM)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=giBsd6TpITM)** · 14 min · available from 20 February 2027, 12:00 UTC
 
 > In this lesson you'll save data in the browser with local storage, session storage, and cookies, and know which to use when.
+
 ## What you'll learn
 
 - Save, read, and remove a value with `localStorage`

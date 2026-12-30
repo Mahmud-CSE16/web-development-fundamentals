@@ -1,8 +1,13 @@
 # Forms and validation
 
-Lesson 67 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/67-forms-and-validation) · Video coming soon
+Lesson 67 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/67-forms-and-validation)
+
+[![Watch the video: Forms and validation](figures/video.jpg)](https://www.youtube.com/watch?v=fuQvYVT5ncE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=fuQvYVT5ncE)** · 15 min · available from 15 February 2027, 12:00 UTC
 
 > In this lesson you'll read what a visitor typed, check it, including with a first regular expression, and show helpful errors.
+
 ## What you'll learn
 
 - Stop a form from sending with `preventDefault` so your script can check it first

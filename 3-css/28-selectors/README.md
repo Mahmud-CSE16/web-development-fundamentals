@@ -1,8 +1,13 @@
 # Selectors
 
-Lesson 28 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/28-selectors) · Video coming soon
+Lesson 28 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/28-selectors)
+
+[![Watch the video: Selectors](figures/video.jpg)](https://www.youtube.com/watch?v=nF7AUcUPP7k)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=nF7AUcUPP7k)** · 15 min · available from 23 January 2027, 12:00 UTC
 
 > In this lesson you'll target exactly the elements you mean with type, class, id, and attribute selectors and combinators.
+
 ## What you'll learn
 
 - Select elements by tag name, by class, and by id

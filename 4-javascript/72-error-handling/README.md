@@ -1,8 +1,13 @@
 # Error handling
 
-Lesson 72 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/72-error-handling) · Video coming soon
+Lesson 72 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/72-error-handling)
+
+[![Watch the video: Error handling](figures/video.jpg)](https://www.youtube.com/watch?v=sowhlIPdoOM)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=sowhlIPdoOM)** · 14 min · available from 18 February 2027, 00:00 UTC
 
 > In this lesson you'll catch errors with try and catch, throw your own, and read an error message in the console.
+
 ## What you'll learn
 
 - Read an error message: where it happened, its name, and what it says

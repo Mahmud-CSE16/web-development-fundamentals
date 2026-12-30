@@ -1,8 +1,13 @@
 # Flexbox: the basics
 
-Lesson 37 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/37-flexbox-basics) · Video coming soon
+Lesson 37 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/37-flexbox-basics)
+
+[![Watch the video: Flexbox: the basics](figures/video.jpg)](https://www.youtube.com/watch?v=cmy7YlSjulw)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=cmy7YlSjulw)** · 14 min · available from 28 January 2027, 00:00 UTC
 
 > In this lesson you'll line items up in a row or a column, space them, and center anything with flexbox.
+
 ## What you'll learn
 
 - Turn an element into a flex container with `display: flex`

@@ -1,8 +1,13 @@
 # HTTP/1.1, HTTP/2, and HTTP/3
 
-Lesson 9 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/09-http-versions) · Video coming soon
+Lesson 9 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/09-http-versions)
+
+[![Watch the video: HTTP/1.1, HTTP/2, and HTTP/3](figures/video.jpg)](https://www.youtube.com/watch?v=9Q19GbP9V6I)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=9Q19GbP9V6I)** · 13 min · available from 7 January 2027, 00:00 UTC
 
 > In this lesson you'll compare the three versions of HTTP in use today and see what each one changed to make pages load faster.
+
 ## What you'll learn
 
 - Explain why one slow file can hold up a whole page on HTTP/1.1

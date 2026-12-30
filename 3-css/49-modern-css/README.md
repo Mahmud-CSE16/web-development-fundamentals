@@ -1,8 +1,13 @@
 # Modern CSS
 
-Lesson 49 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/49-modern-css) · Video coming soon
+Lesson 49 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/49-modern-css)
+
+[![Watch the video: Modern CSS](figures/video.jpg)](https://www.youtube.com/watch?v=EuAkOFkJxTc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=EuAkOFkJxTc)** · 15 min · available from 3 February 2027, 00:00 UTC
 
 > In this lesson you'll use nesting, cascade layers, logical properties, and feature queries, and learn to check whether a feature is safe to use.
+
 ## What you'll learn
 
 - Check whether a CSS feature is safe to use by reading its Baseline status

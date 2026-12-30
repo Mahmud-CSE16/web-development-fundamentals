@@ -1,8 +1,13 @@
 # Semantic HTML and page structure
 
-Lesson 17 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/17-semantic-html-and-structure) · Video coming soon
+Lesson 17 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/17-semantic-html-and-structure)
+
+[![Watch the video: Semantic HTML and page structure](figures/video.jpg)](https://www.youtube.com/watch?v=Z0iqdBt0mgI)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=Z0iqdBt0mgI)** · 14 min · available from 14 January 2027, 12:00 UTC
 
 > In this lesson you'll lay out a page with header, nav, main, and footer, learn block and inline elements, and know when a plain div or span is the right choice.
+
 ## What you'll learn
 
 - Lay out a page with `header`, `nav`, `main`, and `footer`

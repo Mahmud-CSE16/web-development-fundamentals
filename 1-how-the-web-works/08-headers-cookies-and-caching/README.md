@@ -1,8 +1,13 @@
 # Headers, cookies, and caching
 
-Lesson 8 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/08-headers-cookies-and-caching) · Video coming soon
+Lesson 8 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/08-headers-cookies-and-caching)
+
+[![Watch the video: Headers, cookies, and caching](figures/video.jpg)](https://www.youtube.com/watch?v=svpyh--L7HU)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=svpyh--L7HU)** · 15 min · available from 6 January 2027, 12:00 UTC
 
 > In this lesson you'll learn how a forgetful protocol remembers who you are with cookies, and how caching headers keep a site fast.
+
 ## What you'll learn
 
 - Explain how a cookie lets a stateless server recognize you

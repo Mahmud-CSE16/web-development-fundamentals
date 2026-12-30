@@ -1,8 +1,13 @@
 # Node and npm
 
-Lesson 80 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/80-node-and-npm) · Video coming soon
+Lesson 80 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/80-node-and-npm)
+
+[![Watch the video: Node and npm](figures/video.jpg)](https://www.youtube.com/watch?v=NPSLw1DqsbU)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=NPSLw1DqsbU)** · 12 min · available from 22 February 2027, 00:00 UTC
 
 > In this lesson you'll run JavaScript outside the browser and install other people's code with npm.
+
 ## What you'll learn
 
 - Say what Node has that a browser does not, and the other way around

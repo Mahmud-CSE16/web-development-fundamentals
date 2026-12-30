@@ -1,8 +1,13 @@
 # Tables
 
-Lesson 19 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/19-tables) · Video coming soon
+Lesson 19 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/19-tables)
+
+[![Watch the video: Tables](figures/video.jpg)](https://www.youtube.com/watch?v=AlhCm8EMdqE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=AlhCm8EMdqE)** · 12 min · available from 15 January 2027, 12:00 UTC
 
 > In this lesson you'll build a data table with headers and a caption, and learn when a table is the right tool and when it is not.
+
 ## What you'll learn
 
 - Build a table from rows and cells with `table`, `tr`, and `td`

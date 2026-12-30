@@ -1,8 +1,13 @@
 # Rendering data to the page
 
-Lesson 68 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/68-rendering-data) · Video coming soon
+Lesson 68 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/68-rendering-data)
+
+[![Watch the video: Rendering data to the page](figures/video.jpg)](https://www.youtube.com/watch?v=e0DJCl9ho9s)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=e0DJCl9ho9s)** · 14 min · available from 16 February 2027, 00:00 UTC
 
 > In this lesson you'll create elements from a list of data and insert text safely, the core of every interactive page.
+
 ## What you'll learn
 
 - Build one element in three steps: create it, fill it, attach it

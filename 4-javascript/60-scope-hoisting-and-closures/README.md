@@ -1,8 +1,13 @@
 # Scope, hoisting, and closures
 
-Lesson 60 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/60-scope-hoisting-and-closures) · Video coming soon
+Lesson 60 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/60-scope-hoisting-and-closures)
+
+[![Watch the video: Scope, hoisting, and closures](figures/video.jpg)](https://www.youtube.com/watch?v=eZODxUTus3U)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=eZODxUTus3U)** · 14 min · available from 12 February 2027, 00:00 UTC
 
 > In this lesson you'll learn where a variable is visible, why some code works before its declaration, and how a function remembers values.
+
 ## What you'll learn
 
 - Say where a variable can be used and where it cannot

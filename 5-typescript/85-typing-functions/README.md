@@ -1,8 +1,13 @@
 # Typing functions
 
-Lesson 85 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/85-typing-functions) · Video coming soon
+Lesson 85 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/85-typing-functions)
+
+[![Watch the video: Typing functions](figures/video.jpg)](https://www.youtube.com/watch?v=7ewv0db-uVs)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=7ewv0db-uVs)** · 15 min · available from 28 February 2027, 00:00 UTC
 
 > In this lesson you'll type parameters and return values, and make parameters optional or give them defaults.
+
 ## What you'll learn
 
 - Annotate the parameters and the return value of a function

@@ -1,8 +1,13 @@
 # How browsers render a page
 
-Lesson 10 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/10-how-browsers-render-a-page) · Video coming soon
+Lesson 10 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/10-how-browsers-render-a-page)
+
+[![Watch the video: How browsers render a page](figures/video.jpg)](https://www.youtube.com/watch?v=0NsbMoneLBY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=0NsbMoneLBY)** · 14 min · available from 7 January 2027, 12:00 UTC
 
 > In this lesson you'll follow the browser as it turns HTML and CSS text into pixels, because that pipeline explains most of what you'll do in the rest of the course.
+
 ## What you'll learn
 
 - Name the steps a browser takes from HTML text to pixels

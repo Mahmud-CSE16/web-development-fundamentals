@@ -1,8 +1,13 @@
 # Portfolio project: your own page
 
-Lesson 18 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/18-portfolio-html-page) · Video coming soon
+Lesson 18 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/18-portfolio-html-page)
+
+[![Watch the video: Portfolio project: your own page](figures/video.jpg)](https://www.youtube.com/watch?v=2h8KDg2ZXxc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=2h8KDg2ZXxc)** · 16 min · available from 15 January 2027, 00:00 UTC
 
 > In this lesson you'll build your first real page, a personal portfolio with an introduction, an about section, and a list of projects, using everything from the HTML lessons so far.
+
 ## What you'll learn
 
 - Plan a portfolio as regions and sections before typing any HTML

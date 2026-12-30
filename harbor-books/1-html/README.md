@@ -15,7 +15,7 @@ In this step you'll build the bookshop site in plain HTML, four linked pages wit
 ## Learn it
 
 - Written lesson: [Project: a multi-page website](https://hexcursion.com/courses/web-development-fundamentals/26-project-html-site)
-- Video: coming soon on the Hexcursion Studio channel
+- Video: [watch on YouTube](https://www.youtube.com/watch?v=Ec5ikGpgGZY), available from 19 January 2027, 00:00 UTC
 
 ## Run it
 

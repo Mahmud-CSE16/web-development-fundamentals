@@ -1,8 +1,13 @@
 # Text: headings, paragraphs, and lists
 
-Lesson 13 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/13-text-headings-and-lists) · Video coming soon
+Lesson 13 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/13-text-headings-and-lists)
+
+[![Watch the video: Text: headings, paragraphs, and lists](figures/video.jpg)](https://www.youtube.com/watch?v=VCkm2Eqv6ZY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=VCkm2Eqv6ZY)** · 14 min · available from 12 January 2027, 12:00 UTC
 
 > In this lesson you'll structure text with headings, paragraphs, lists, emphasis, and quotations, and learn why heading order matters to people and to search engines.
+
 ## What you'll learn
 
 - Organize a page with headings in the right order

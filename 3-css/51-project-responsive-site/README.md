@@ -1,8 +1,13 @@
 # Project: a responsive website
 
-Lesson 51 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/51-project-responsive-site) · Video coming soon
+Lesson 51 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/51-project-responsive-site)
+
+[![Watch the video: Project: a responsive website](figures/video.jpg)](https://www.youtube.com/watch?v=8PLBGOBj2HA)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=8PLBGOBj2HA)** · 17 min · available from 4 February 2027, 00:00 UTC
 
 > In this lesson you'll style the bookshop site from bare HTML into a responsive design with a dark mode.
+
 ## What you'll learn
 
 - Turn a client's wishes into design tokens: colors, type, spacing, corners, and shadows

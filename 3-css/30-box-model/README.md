@@ -1,8 +1,13 @@
 # The box model
 
-Lesson 30 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/30-box-model) · Video coming soon
+Lesson 30 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/30-box-model)
+
+[![Watch the video: The box model](figures/video.jpg)](https://www.youtube.com/watch?v=nYJ7t39Nnzc)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=nYJ7t39Nnzc)** · 14 min · available from 24 January 2027, 12:00 UTC
 
 > In this lesson you'll see every element as a box with content, padding, border, and margin, and control its size with box-sizing.
+
 ## What you'll learn
 
 - Name the four layers of an element's box: content, padding, border, and margin

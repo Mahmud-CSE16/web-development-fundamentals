@@ -1,8 +1,13 @@
 # Utility types
 
-Lesson 90 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/90-utility-types) · Video coming soon
+Lesson 90 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/90-utility-types)
+
+[![Watch the video: Utility types](figures/video.jpg)](https://www.youtube.com/watch?v=zQwHrB_uHyg)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=zQwHrB_uHyg)** · 14 min · available from 2 March 2027, 12:00 UTC
 
 > In this lesson you'll build new types from existing ones with Partial, Pick, Omit, Record, and keyof.
+
 ## What you'll learn
 
 - Build a new type from an existing one instead of writing it again

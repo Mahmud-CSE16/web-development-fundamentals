@@ -1,8 +1,13 @@
 # HTTP: requests and responses
 
-Lesson 5 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/05-http-requests-and-responses) · Video coming soon
+Lesson 5 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/05-http-requests-and-responses)
+
+[![Watch the video: HTTP: requests and responses](figures/video.jpg)](https://www.youtube.com/watch?v=L5aEma4JTOE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=L5aEma4JTOE)** · 12 min · available from 5 January 2027, 00:00 UTC
 
 > In this lesson you'll see the conversation every web page starts with, a request and a response, and read the methods, headers, and body that make it up.
+
 ## What you'll learn
 
 - Describe the request and response that every page load starts with

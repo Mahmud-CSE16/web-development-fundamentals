@@ -1,8 +1,13 @@
 # Container queries and fluid layout
 
-Lesson 43 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/43-container-queries-and-fluid-layout) · Video coming soon
+Lesson 43 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/43-container-queries-and-fluid-layout)
+
+[![Watch the video: Container queries and fluid layout](figures/video.jpg)](https://www.youtube.com/watch?v=kpUQ9WUCHWE)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=kpUQ9WUCHWE)** · 14 min · available from 31 January 2027, 00:00 UTC
 
 > In this lesson you'll write components that adapt to the space they are given, and type and spacing that scale smoothly.
+
 ## What you'll learn
 
 - Explain why a media query cannot tell a component how much room it has

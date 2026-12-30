@@ -1,8 +1,13 @@
 # Why TypeScript
 
-Lesson 83 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/83-why-typescript) · Video coming soon
+Lesson 83 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/83-why-typescript)
+
+[![Watch the video: Why TypeScript](figures/video.jpg)](https://www.youtube.com/watch?v=9ZOOsu4MIaQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=9ZOOsu4MIaQ)** · 14 min · available from 27 February 2027, 00:00 UTC
 
 > In this lesson you'll see the bugs TypeScript catches before your code runs, install it, and check and run your first typed file.
+
 ## What you'll learn
 
 - Explain what TypeScript adds to JavaScript and what it leaves alone

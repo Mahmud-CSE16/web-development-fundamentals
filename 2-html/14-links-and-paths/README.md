@@ -1,8 +1,13 @@
 # Links and file paths
 
-Lesson 14 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/14-links-and-paths) · Video coming soon
+Lesson 14 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/14-links-and-paths)
+
+[![Watch the video: Links and file paths](figures/video.jpg)](https://www.youtube.com/watch?v=GsRS54Wh_WQ)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=GsRS54Wh_WQ)** · 14 min · available from 13 January 2027, 00:00 UTC
 
 > In this lesson you'll connect pages with links, and learn relative and absolute paths so a link works on your machine and on the live site.
+
 ## What you'll learn
 
 - Write a link with the `a` element and its `href` attribute

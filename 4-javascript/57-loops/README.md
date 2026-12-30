@@ -1,8 +1,13 @@
 # Loops
 
-Lesson 57 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/57-loops) · Video coming soon
+Lesson 57 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/57-loops)
+
+[![Watch the video: Loops](figures/video.jpg)](https://www.youtube.com/watch?v=pex2IGIHujw)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=pex2IGIHujw)** · 14 min · available from 10 February 2027, 12:00 UTC
 
 > In this lesson you'll repeat work with for, while, and for of, and stop or skip a round on purpose.
+
 ## What you'll learn
 
 - Repeat a block a set number of times with a `for` loop

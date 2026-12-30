@@ -1,8 +1,13 @@
 # Typing API data
 
-Lesson 94 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/94-typing-api-data) · Video coming soon
+Lesson 94 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/94-typing-api-data)
+
+[![Watch the video: Typing API data](figures/video.jpg)](https://www.youtube.com/watch?v=7yBSglS8Yug)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=7yBSglS8Yug)** · 14 min · available from 4 March 2027, 12:00 UTC
 
 > In this lesson you'll type the result of a fetch call, and learn why data from outside still has to be checked at run time.
+
 ## What you'll learn
 
 - Type a function that fetches data, including the `Promise` it returns

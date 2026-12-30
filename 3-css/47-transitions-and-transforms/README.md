@@ -1,8 +1,13 @@
 # Transitions and transforms
 
-Lesson 47 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/47-transitions-and-transforms) · Video coming soon
+Lesson 47 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/47-transitions-and-transforms)
+
+[![Watch the video: Transitions and transforms](figures/video.jpg)](https://www.youtube.com/watch?v=-GTLolFs8YY)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=-GTLolFs8YY)** · 15 min · available from 2 February 2027, 00:00 UTC
 
 > In this lesson you'll move, scale, and rotate elements and animate the change smoothly, and learn which properties are cheap to animate.
+
 ## What you'll learn
 
 - Move, scale, and rotate an element with `transform`

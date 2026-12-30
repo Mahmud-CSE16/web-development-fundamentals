@@ -1,8 +1,13 @@
 # Destructuring and spread
 
-Lesson 64 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/64-destructuring-and-spread) · Video coming soon
+Lesson 64 of 102 in [Web Development Fundamentals](https://hexcursion.com/courses/web-development-fundamentals) · [Read it on hexcursion.com](https://hexcursion.com/courses/web-development-fundamentals/64-destructuring-and-spread)
+
+[![Watch the video: Destructuring and spread](figures/video.jpg)](https://www.youtube.com/watch?v=hSWLoxMwjS4)
+
+**▶ [Watch this lesson on YouTube](https://www.youtube.com/watch?v=hSWLoxMwjS4)** · 15 min · available from 14 February 2027, 00:00 UTC
 
 > In this lesson you'll unpack values from arrays and objects, copy and merge them with spread, and read missing data safely.
+
 ## What you'll learn
 
 - Unpack several values from an object or an array in one statement
